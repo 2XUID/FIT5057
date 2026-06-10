@@ -1,0 +1,54 @@
+{
+  "purpose": "Authoritative Week 10 demo restore state for the MindFlow A2 Trello Scrum Board.",
+  "board": {
+    "url": "https://trello.com/b/iq5z9wDx/mindflow-a2-scrum-board-digital-load-self-tracking-and-rules-based-guidance-pilot",
+    "title": "MindFlow A2 Scrum Board | Digital Load Self-Tracking and Rules-Based Guidance Pilot",
+    "description": "Team 0610 Week 10 Scrum Board for FIT5057 Assignment 2. This board plans one bounded pilot feature for MindFlow: digital load self-tracking and rules-based support guidance for first-year students. It is scoped to a vertical slice only and must remain consistent with the Task 3.3.4 product backlog in the written submission.\n\nTutor clarification applied: 3.1.1 team demonstration uses 16 representative user stories on this Trello board. 3.3.4 written submission uses the full 32-story product backlog. US01-US16 on this board are the demonstrated representative sample inside the larger written backlog; US17-US32 are written-report extension stories and are not added to this Week 10 demo board.\n\nWeek 10 simulation context: Sprint 2, Day 3 of 10. Sprint objective: Deliver a testable student-facing path from a saved digital-load entry to a plain-language summary and first rules-based support guidance, while keeping all messaging non-clinical and consent-bound."
+  },
+  "lists": [
+    "Product Backlog",
+    "Sprint Backlog / To Do",
+    "In Progress",
+    "Blocked",
+    "Review / AC Check",
+    "Done"
+  ],
+  "memberAssignments": {
+    "Rui Qin": ["US01", "US02", "US05", "US10", "US14", "US16"],
+    "Wenlang Pan": ["US06", "US08", "US09"],
+    "Yude Lin": ["US03", "US07", "US15"],
+    "Xinzi Liu": ["US04", "US11", "US12", "US13"]
+  },
+  "initialDemoState": {
+    "Product Backlog": ["US09", "US10", "US11", "US12", "US13", "US14", "US15", "US16"],
+    "Sprint Backlog / To Do": ["US08"],
+    "In Progress": ["US05", "US07"],
+    "Blocked": ["US06"],
+    "Review / AC Check": ["US04"],
+    "Done": ["US01", "US02", "US03"]
+  },
+  "cards": [
+    {"id": "US01", "title": "US01 | Understand pilot data collection | Must | 3 SP | Sprint 1 | Owner: Rui", "list": "Done", "owner": "Rui Qin", "priority": "Must Have", "sprint": "Sprint 1", "epic": "E1 Consent and Safe Onboarding", "progress": 100, "blockerStatus": "None", "acChecked": [1, 2, 3, 4], "acTotal": 4, "statusLabels": ["AC Complete"]},
+    {"id": "US02", "title": "US02 | Opt in and change participation | Must | 5 SP | Sprint 1 | Owner: Rui", "list": "Done", "owner": "Rui Qin", "priority": "Must Have", "sprint": "Sprint 1", "epic": "E1 Consent and Safe Onboarding", "progress": 100, "blockerStatus": "None", "acChecked": [1, 2, 3, 4, 5], "acTotal": 5, "statusLabels": ["AC Complete"]},
+    {"id": "US03", "title": "US03 | Record daily digital load | Must | 5 SP | Sprint 1 | Owner: Yude", "list": "Done", "owner": "Yude Lin", "priority": "Must Have", "sprint": "Sprint 1", "epic": "E2 Digital Load Capture", "progress": 100, "blockerStatus": "None", "acChecked": [1, 2, 3, 4, 5], "acTotal": 5, "statusLabels": ["AC Complete"]},
+    {"id": "US04", "title": "US04 | Show validation messages | Must | 3 SP | Sprint 1 | Owner: Xinzi", "list": "Review / AC Check", "owner": "Xinzi Liu", "priority": "Must Have", "sprint": "Sprint 1", "epic": "E2 Digital Load Capture", "progress": 100, "blockerStatus": "None", "acChecked": [1, 2, 3, 4, 5], "acTotal": 5, "statusLabels": ["Needs Review", "AC Complete"]},
+    {"id": "US05", "title": "US05 | View digital load summary | Must | 5 SP | Sprint 2 | Owner: Rui", "list": "In Progress", "owner": "Rui Qin", "priority": "Must Have", "sprint": "Sprint 2", "epic": "E3 Summary and Reflection", "progress": 80, "blockerStatus": "Needs Review", "acChecked": [1, 2, 3, 4], "acTotal": 5, "statusLabels": ["Needs Review"]},
+    {"id": "US06", "title": "US06 | Display guided reflection prompts | Should | 3 SP | Sprint 2 | Owner: Wenlang", "list": "Blocked", "owner": "Wenlang Pan", "priority": "Should Have", "sprint": "Sprint 2", "epic": "E3 Summary and Reflection", "progress": 40, "blockerStatus": "Blocked", "acChecked": [1, 2], "acTotal": 5, "statusLabels": ["Blocked"]},
+    {"id": "US07", "title": "US07 | Generate rules-based support guidance | Must | 8 SP | Sprint 2 | Owner: Yude", "list": "In Progress", "owner": "Yude Lin", "priority": "Must Have", "sprint": "Sprint 2", "epic": "E4 Rules-Based Guidance", "progress": 40, "blockerStatus": "At Risk", "acChecked": [1, 2], "acTotal": 5, "statusLabels": ["At Risk"]},
+    {"id": "US08", "title": "US08 | Open support service details | Should | 3 SP | Sprint 2 | Owner: Wenlang", "list": "Sprint Backlog / To Do", "owner": "Wenlang Pan", "priority": "Should Have", "sprint": "Sprint 2", "epic": "E4 Rules-Based Guidance", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []},
+    {"id": "US09", "title": "US09 | Avoid clinical labels in guidance | Must | 5 SP | Sprint 3 | Owner: Wenlang", "list": "Product Backlog", "owner": "Wenlang Pan", "priority": "Must Have", "sprint": "Sprint 3", "epic": "E5 Safe Messaging and Boundaries", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []},
+    {"id": "US10", "title": "US10 | Show urgent help information | Must | 3 SP | Sprint 3 | Owner: Rui", "list": "Product Backlog", "owner": "Rui Qin", "priority": "Must Have", "sprint": "Sprint 3", "epic": "E5 Safe Messaging and Boundaries", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []},
+    {"id": "US11", "title": "US11 | Make tracking and guidance accessible | Should | 5 SP | Sprint 3 | Owner: Xinzi", "list": "Product Backlog", "owner": "Xinzi Liu", "priority": "Should Have", "sprint": "Sprint 3", "epic": "E6 Accessibility and Usability", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []},
+    {"id": "US12", "title": "US12 | Show tracking progress indicator | Could | 3 SP | Sprint 3 | Owner: Xinzi", "list": "Product Backlog", "owner": "Xinzi Liu", "priority": "Could Have", "sprint": "Sprint 3", "epic": "E6 Accessibility and Usability", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []},
+    {"id": "US13", "title": "US13 | Rate usefulness of summary and guidance | Should | 3 SP | Sprint 4 | Owner: Xinzi", "list": "Product Backlog", "owner": "Xinzi Liu", "priority": "Should Have", "sprint": "Sprint 4", "epic": "E7 Pilot Feedback and Evaluation", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []},
+    {"id": "US14", "title": "US14 | View aggregated pilot metrics | Should | 5 SP | Sprint 4 | Owner: Rui", "list": "Product Backlog", "owner": "Rui Qin", "priority": "Should Have", "sprint": "Sprint 4", "epic": "E7 Pilot Feedback and Evaluation", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []},
+    {"id": "US15", "title": "US15 | Show acceptance evidence | Must | 3 SP | Sprint 4 | Owner: Yude", "list": "Product Backlog", "owner": "Yude Lin", "priority": "Must Have", "sprint": "Sprint 4", "epic": "E8 Release Readiness and Learning Loop", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []},
+    {"id": "US16", "title": "US16 | Record blockers and decisions | Must | 3 SP | Sprint 4 | Owner: Rui", "list": "Product Backlog", "owner": "Rui Qin", "priority": "Must Have", "sprint": "Sprint 4", "epic": "E8 Release Readiness and Learning Loop", "progress": 0, "blockerStatus": "None", "acChecked": [], "acTotal": 5, "statusLabels": []}
+  ],
+  "demoMovements": [
+    "Rui moves US05 from In Progress to Review / AC Check.",
+    "Wenlang keeps US06 in Blocked and records blocker owner/action/due time.",
+    "Yude keeps US07 in In Progress and checks AC3 to update progress from 40% to 60%.",
+    "Xinzi moves US04 from Review / AC Check to Done."
+  ]
+}

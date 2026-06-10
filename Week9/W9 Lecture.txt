@@ -1,0 +1,3270 @@
+[Clay-094-LG02] 16:03:14
+Ye so it doesn't have a lot of in between.
+
+[Rumana Ahmed] 16:03:23
+I'm actually scared to see myself on the big screen. That's why I keep my camera off.
+
+[Clay-094-LG02] 16:03:29
+Let us see you, at least.
+
+[Clay-094-LG02] 16:03:34
+Don't be shine.
+
+[Rumana Ahmed] 16:03:36
+然后maybe next time not today.
+
+[Clay-094-LG02] 16:03:44
+There is not a lot of opportunities left. So if you want to be known,
+
+[Clay-094-LG02] 16:03:50
+E, for instance,
+
+[Sulaiman Al Sheibani] 16:04:00
+Sent as.
+
+[Sulaiman Al Sheibani] 16:04:04
+Can you hear me.
+
+[Rumana Ahmed] 16:04:09
+I can hear you, Solem. I'm not sure if someone's gonna.
+
+[Sulaiman Al Sheibani] 16:04:14
+Do you have an idea, Romana? If.
+
+[Sulaiman Al Sheibani] 16:04:16
+The Setu, starting this week or.
+
+[Clay-094-LG02] 16:04:19
+啊。Sorry can hear you over here, even if you don't hear us.
+
+[Sulaiman Al Sheibani] 16:04:24
+okay?
+
+[Clay-094-LG02] 16:04:25
+Set to usually opens the end of week. Ten.
+
+[Sulaiman Al Sheibani] 16:04:28
+Okay. Next week,
+
+[Clay-094-LG02] 16:04:31
+No, go ead.
+
+[Clay-094-LG02] 16:04:37
+的方面。
+
+[Clay-094-LG02] 16:05:11
+喔。Playing with the.
+
+[Clay-094-LG02] 16:05:17
+Camera, side.
+
+[Clay-094-LG02] 16:05:21
+Okay? Okay?
+
+[Clay-094-LG02] 16:05:24
+那也没错，much better. Okay,
+
+[Clay-094-LG02] 16:05:30
+This is too close.
+
+[Clay-094-LG02] 16:05:35
+This is worse.
+
+[Clay-094-LG02] 16:05:41
+那就是。
+
+[Clay-094-LG02] 16:05:48
+到时候就sorry,
+
+[Clay-094-LG02] 16:05:51
+我们。
+
+[Clay-094-LG02] 16:05:55
+To the previous one,
+
+[Clay-094-LG02] 16:06:19
+So it's nice to know that there is a bit of stress with everyone.
+
+[Clay-094-LG02] 16:06:24
+working on assignments, fatigue…
+
+[Clay-094-LG02] 16:06:26
+I think we've got all so tired, so…
+
+[Clay-094-LG02] 16:06:29
+Let us start this week.
+
+[Clay-094-LG02] 16:06:31
+9 concepts…
+
+[Clay-094-LG02] 16:06:34
+Today, Fahin is going to lead.
+
+[Clay-094-LG02] 16:06:36
+some of the content, contents, and I'm here to support.
+
+[Clay-094-LG02] 16:06:39
+As well as the rest of the team.
+
+[Clay-094-LG02] 16:06:42
+By whom, what do we have? Thank you, Salaz. Um, we're happy to…
+
+[Clay-094-LG02] 16:06:46
+I believe this lecture, um…
+
+[Clay-094-LG02] 16:06:48
+I decided to sell us, and thanks for giving me the opportunity to do that.
+
+[Clay-094-LG02] 16:06:52
+Uh, before I go down…
+
+[Clay-094-LG02] 16:06:54
+Let's start. Today, we'll talk about agile execution, from personas to sprint completion.
+
+[Clay-094-LG02] 16:07:01
+And, um, seminal activities you're gonna be doing in your applied classes as well.
+
+[Clay-094-LG02] 16:07:06
+and learn about a child execution.
+
+[Clay-094-LG02] 16:07:09
+Last week, we learned about…
+
+[Clay-094-LG02] 16:07:12
+from whatever approaches to a high fractures.
+
+[Clay-094-LG02] 16:07:15
+a discussion about sprints and scrum.
+
+[Clay-094-LG02] 16:07:18
+Today, we're gonna delve deeper into it.
+
+[Clay-094-LG02] 16:07:29
+The unique swim activities that possess groups,
+
+[Clay-094-LG02] 16:07:33
+As you see, they are not different to what you have already learned in what calls
+
+[Clay-094-LG02] 16:07:39
+It's just done in a different manner, but the approach has…
+
+[Clay-094-LG02] 16:07:42
+From beginning to end, stay same in terms of process groups.
+
+[Clay-094-LG02] 16:07:47
+initiation, planning, execution, monitoring and controlling, closing.
+
+[Clay-094-LG02] 16:07:53
+Captainly stay the same, but what we do inside them…
+
+[Clay-094-LG02] 16:07:56
+changes for both the approaches.
+
+[Clay-094-LG02] 16:07:58
+initiation, you know, again, determine rules, decide how many sprints,
+
+[Clay-094-LG02] 16:08:04
+each release, and the scope of software to deliver, so…
+
+[Clay-094-LG02] 16:08:08
+As opposed to waterfall, where everything was
+
+[Clay-094-LG02] 16:08:11
+done, from start to end in one go.
+
+[Clay-094-LG02] 16:08:14
+In a child, we do it in different sprints.
+
+[Clay-094-LG02] 16:08:17
+And we… in each video initiation,
+
+[Clay-094-LG02] 16:08:21
+For one sprint and then come to second sprint, then come to third sprint.
+
+[Clay-094-LG02] 16:08:26
+Second is planning.
+
+[Clay-094-LG02] 16:08:28
+green spring back knobs,
+
+[Clay-094-LG02] 16:08:30
+create relief backlog, so…
+
+[Clay-094-LG02] 16:08:32
+a fall, you create a product backlog, which would have…
+
+[Clay-094-LG02] 16:08:35
+Everything that should go.
+
+[Clay-094-LG02] 16:08:38
+was the development of this product.
+
+[Clay-094-LG02] 16:08:41
+and you take out from that for one sprint.
+
+[Clay-094-LG02] 16:08:45
+Then you take off the second sprint. So, as I said that we work in different sprints.
+
+[Clay-094-LG02] 16:08:49
+We created these backlog, we plan work each day in the daily scrum, so you have scrum meeting,
+
+[Clay-094-LG02] 16:08:54
+After each run. After each, um…
+
+[Clay-094-LG02] 16:08:59
+And, um, and document stumbling blocks in a list.
+
+[Clay-094-LG02] 16:09:05
+He said your experience.
+
+[Clay-094-LG02] 16:09:07
+produce a suitable product at the end of each spread.
+
+[Clay-094-LG02] 16:09:10
+So, that is before the difference between agile and one for us love?
+
+[Clay-094-LG02] 16:09:14
+So, things you do, um, a dime.
+
+[Clay-094-LG02] 16:09:17
+I have a question that was asked before I started. Oh, yeah, please.
+
+[Clay-094-LG02] 16:09:22
+Our team online can also help if they have a better answer.
+
+[Clay-094-LG02] 16:09:25
+But, um, there was this cheeky person that said that there is a lot of…
+
+[Clay-094-LG02] 16:09:30
+Right thing here. We have heard that this is IT project management, and…
+
+[Clay-094-LG02] 16:09:34
+Um, now we are in the Agile stage.
+
+[Clay-094-LG02] 16:09:37
+Why are we still supposed to write so much?
+
+[Clay-094-LG02] 16:09:41
+Okay, well, there's don't seem to be a lot of difference there.
+
+[Clay-094-LG02] 16:09:44
+What do you think? That's a good question. I think, um, there's a stereotype that in Agile,
+
+[Clay-094-LG02] 16:09:51
+We only focus on development.
+
+[Clay-094-LG02] 16:09:53
+and not on other artifacts for planning.
+
+[Clay-094-LG02] 16:09:57
+Uh, we must do planning for all the sprints in order to
+
+[Clay-094-LG02] 16:10:02
+Attain the task, or develop?
+
+[Clay-094-LG02] 16:10:04
+Our MDP?
+
+[Clay-094-LG02] 16:10:06
+That being said, um, instead of following
+
+[Clay-094-LG02] 16:10:09
+things from beginning to end in, um, a sequence.
+
+[Clay-094-LG02] 16:10:14
+We come back to our documents, revise it,
+
+[Clay-094-LG02] 16:10:16
+And, um, yeah, execute.
+
+[Clay-094-LG02] 16:10:20
+Um, in different sprints. I think that answers my question, but because previously we told people that we have a number of scrum masters here,
+
+[Clay-094-LG02] 16:10:29
+with us today in our class, I want to ask them as well, so I want to be able to share your experience in
+
+[Clay-094-LG02] 16:10:36
+industry. Um, as a Scrum Master, do you actually do that much writing?
+
+[Clay-094-LG02] 16:10:41
+Or does everything happen through conversation?
+
+[Sulaiman Al Sheibani] 16:10:48
+Yeah, Senna, so, Fahin.
+
+[Sulaiman Al Sheibani] 16:10:54
+One of the agile values is that, um,
+
+[Sulaiman Al Sheibani] 16:10:58
+um, walking as…
+
+[Sulaiman Al Sheibani] 16:10:59
+Brahim mentioned that they… they're more focusing on… on them developing the things.
+
+[Sulaiman Al Sheibani] 16:11:05
+and walking over the documentation.
+
+[Sulaiman Al Sheibani] 16:11:09
+I mean, theoretically, that's… that is correct.
+
+[Sulaiman Al Sheibani] 16:11:15
+However, um…
+
+[Sulaiman Al Sheibani] 16:11:18
+the documentation, or the writing part,
+
+[Sulaiman Al Sheibani] 16:11:21
+It might be having during some…
+
+[Sulaiman Al Sheibani] 16:11:25
+specific content of that sprint lifecycle.
+
+[Sulaiman Al Sheibani] 16:11:28
+So, they, as Fahim mentioned, yeah, they might be some planning.
+
+[Sulaiman Al Sheibani] 16:11:33
+And they… and…
+
+[Sulaiman Al Sheibani] 16:11:36
+they might be some…
+
+[Sulaiman Al Sheibani] 16:11:39
+um… reflection.
+
+[Sulaiman Al Sheibani] 16:11:41
+side, they might be at the retrospective.
+
+[Sulaiman Al Sheibani] 16:11:45
+The writing here is… is happening using different tools and techniques.
+
+[Sulaiman Al Sheibani] 16:11:51
+Which has not been the case when we do the waterfall.
+
+[Sulaiman Al Sheibani] 16:11:54
+So, um…
+
+[Sulaiman Al Sheibani] 16:11:56
+And the reason here is to make it more flexible.
+
+[Sulaiman Al Sheibani] 16:12:00
+Yeah, so…
+
+[Sulaiman Al Sheibani] 16:12:02
+the main part is to delivering something to the client,
+
+[Sulaiman Al Sheibani] 16:12:06
+But at the same time,
+
+[Sulaiman Al Sheibani] 16:12:08
+We need to make sure we documented what we agreed on,
+
+[Sulaiman Al Sheibani] 16:12:13
+And what is need to be improved?
+
+[Sulaiman Al Sheibani] 16:12:16
+But it's not in that details.
+
+[Sulaiman Al Sheibani] 16:12:19
+in advance, so… but as we're going through the…
+
+[Sulaiman Al Sheibani] 16:12:23
+project lab cycle, we keep documented
+
+[Sulaiman Al Sheibani] 16:12:26
+what we did, and how we're delivering, and what we agreed with the client.
+
+[Clay-094-LG02] 16:12:33
+Thank you, Sliman. That's actually an interesting perspective.
+
+[Clay-094-LG02] 16:12:36
+Um, again, I'd remind you that I personally don't have the agile experience at work,
+
+[Clay-094-LG02] 16:12:42
+together with me, we have slime on, we have Nagar, we have other team members who have done it.
+
+[Clay-094-LG02] 16:12:47
+done it in action, so that's why I'm referring to them in this case.
+
+[Clay-094-LG02] 16:12:51
+And, um, other than those people that I just named, we have, uh…
+
+[Clay-094-LG02] 16:12:56
+conversations around the difference of project management in IT.
+
+[Clay-094-LG02] 16:13:01
+In many different contexts, not just teaching.
+
+[Clay-094-LG02] 16:13:04
+What I've learned is that, uh,
+
+[Clay-094-LG02] 16:13:05
+The amount of planning that you do in an Agile context is actually…
+
+[Clay-094-LG02] 16:13:10
+intensive that what you're doing multiple.
+
+[Clay-094-LG02] 16:13:12
+Once upon, you might spend months on doing it, but basically,
+
+[Clay-094-LG02] 16:13:16
+They're done after that. We never stoplighting.
+
+[Clay-094-LG02] 16:13:19
+And you need to use your tools to keep on track, and keep track of what is planned.
+
+[Clay-094-LG02] 16:13:25
+What does, uh, prioritize, what has deprioritized, and all of that.
+
+[Clay-094-LG02] 16:13:29
+But it may not appear as the immense debate was a fortune, but it's actually way more intense, from what I've learned. It just appears differently.
+
+[Clay-094-LG02] 16:13:38
+In the contents of the unit, obviously, don't have the capacity to keep track of every tool.
+
+[Clay-094-LG02] 16:13:44
+That's why we still expect you to submit one document to us.
+
+[Clay-094-LG02] 16:13:49
+But don't think that this is the same style. It is different, and as we are going through
+
+[Clay-094-LG02] 16:13:55
+to week by week, um, learning.
+
+[Clay-094-LG02] 16:13:57
+We'll see that more of the differences.
+
+[Clay-094-LG02] 16:14:00
+Now, sorry, thank you that I interrupted, please go on.
+
+[Clay-094-LG02] 16:14:03
+Thank you, as well as the useful information, Saliman and Finance.
+
+[Clay-094-LG02] 16:14:07
+Um, yeah, then basically, execution…
+
+[Clay-094-LG02] 16:14:10
+As I think we've already discussed, we have to…
+
+[Clay-094-LG02] 16:14:14
+the core difference between waterfall and agile.
+
+[Clay-094-LG02] 16:14:20
+We get into customer collaboration or client interaction more
+
+[Clay-094-LG02] 16:14:24
+So then, what we do in Waterfall, where we present things
+
+[Clay-094-LG02] 16:14:27
+In one group, in the end.
+
+[Clay-094-LG02] 16:14:29
+In a child, you keep meeting your clients?
+
+[Clay-094-LG02] 16:14:32
+Show them one segment, then move…
+
+[Clay-094-LG02] 16:14:35
+And then, next sprint, plan for next sprint, based on feedback, that's what I was mentioning as well.
+
+[Clay-094-LG02] 16:14:42
+plug in, execute your second sprint.
+
+[Clay-094-LG02] 16:14:44
+meet the client again, and, um, you will…
+
+[Clay-094-LG02] 16:14:47
+wondering and controlling the dog's issues.
+
+[Clay-094-LG02] 16:14:49
+When they arrive, and then, yeah.
+
+[Clay-094-LG02] 16:14:53
+effects, as we talked about.
+
+[Clay-094-LG02] 16:14:55
+move on to the next slide.
+
+[Clay-094-LG02] 16:14:58
+said that it's not different from Painbook Guide.
+
+[Clay-094-LG02] 16:15:01
+You still have to create a product charter, stakeholders, stakeholder medicine strategy, and kickoff meeting.
+
+[Clay-094-LG02] 16:15:08
+what different else take code identification.
+
+[Clay-094-LG02] 16:15:10
+trading personas that we'll talk about today.
+
+[Clay-094-LG02] 16:15:13
+And for the vision, determining high-level objectives and goals
+
+[Clay-094-LG02] 16:15:17
+target users and system requirements.
+
+[Clay-094-LG02] 16:15:20
+That's more of a thing, right? Who exactly is gonna use the piston?
+
+[Clay-094-LG02] 16:15:25
+Where are they based? So you actually learn a lot about your user.
+
+[Clay-094-LG02] 16:15:32
+And the example of project rules.
+
+[Clay-094-LG02] 16:15:36
+Quantil is the one who actually founds your project.
+
+[Clay-094-LG02] 16:15:39
+a project manager identifies IP infrastructure requirements,
+
+[Clay-094-LG02] 16:15:44
+Productions.
+
+[Clay-094-LG02] 16:15:46
+is the one who identified Kido will support user story development.
+
+[Clay-094-LG02] 16:15:50
+develop, manage, and refine product platform.
+
+[Clay-094-LG02] 16:15:53
+backup is everything that you need to develop.
+
+[Clay-094-LG02] 16:15:55
+for your project, for your product.
+
+[Clay-094-LG02] 16:16:00
+is the one to plan and manages
+
+[Clay-094-LG02] 16:16:01
+And Square Master acts as a facilitator and coach.
+
+[Clay-094-LG02] 16:16:05
+Supposedly product owner eliminates any blockers and…
+
+[Clay-094-LG02] 16:16:09
+Any impediments?
+
+[Clay-094-LG02] 16:16:11
+documenting can comprise a few people.
+
+[Clay-094-LG02] 16:16:13
+Need application developer, app data collection…
+
+[Clay-094-LG02] 16:16:19
+security and privacy specialist. So, uh, yeah.
+
+[Clay-094-LG02] 16:16:22
+And so on, and your team can expand.
+
+[Clay-094-LG02] 16:16:26
+Understanding your users and building a user-centric project.
+
+[Clay-094-LG02] 16:16:30
+So why empathy matters in a job?
+
+[Clay-094-LG02] 16:16:32
+And, uh, you can see on the fly there's
+
+[Clay-094-LG02] 16:16:34
+empathy and sympathy. Um…
+
+[Clay-094-LG02] 16:16:37
+We would, uh, appeal sometimes together.
+
+[Clay-094-LG02] 16:16:42
+Sympathy is when we…
+
+[Clay-094-LG02] 16:16:44
+Listen to someone's issues from a second-person perspective.
+
+[Clay-094-LG02] 16:16:49
+But entities, when we actually want to, uh…
+
+[Clay-094-LG02] 16:16:51
+delve into the issues, and actually…
+
+[Clay-094-LG02] 16:16:55
+experience the issues that they are having, try to experience them,
+
+[Clay-094-LG02] 16:16:59
+solve the real pain point.
+
+[Clay-094-LG02] 16:17:01
+New pain points and problems.
+
+[Clay-094-LG02] 16:17:03
+And if you have real empathy, then you can design better solutions.
+
+[Clay-094-LG02] 16:17:09
+And, um, yep.
+
+[Clay-094-LG02] 16:17:11
+Let's move on to the next slide. Project vision.
+
+[Clay-094-LG02] 16:17:16
+A project, vision or business vision, is a clear, concise, and inspiring statement that
+
+[Clay-094-LG02] 16:17:20
+desired long-term future state of project.
+
+[Clay-094-LG02] 16:17:24
+Those were not high-level objectives. What is the overarching goal of your project? High-level goals?
+
+[Clay-094-LG02] 16:17:29
+And if I specify milestones.
+
+[Clay-094-LG02] 16:17:31
+Similar to what you have done previously for Assignment 1 as well.
+
+[Clay-094-LG02] 16:17:35
+And target users, here.
+
+[Clay-094-LG02] 16:17:38
+what the difference would be that you would be, uh, focusing more on…
+
+[Clay-094-LG02] 16:17:42
+Your minimum viable product, what is the product?
+
+[Clay-094-LG02] 16:17:45
+that you are still developing?
+
+[Clay-094-LG02] 16:17:48
+And I wanted to be contact users who will not dealt with.
+
+[Clay-094-LG02] 16:17:52
+what benefits they want.
+
+[Clay-094-LG02] 16:17:54
+What is the system requirements?
+
+[Clay-094-LG02] 16:17:57
+Defining for the next value proposition.
+
+[Clay-094-LG02] 16:18:00
+So, I've killed problem statement,
+
+[Clay-094-LG02] 16:18:01
+Elaborate on the value your project offers.
+
+[Clay-094-LG02] 16:18:04
+Gather user focus requirements.
+
+[Clay-094-LG02] 16:18:06
+So, for example, allow students to easily track their application status,
+
+[Clay-094-LG02] 16:18:10
+Instead of implement a status update database. So think, like, your end user.
+
+[Clay-094-LG02] 16:18:16
+I'm usually in the overly word.
+
+[Clay-094-LG02] 16:18:19
+interact with your real customers.
+
+[Clay-094-LG02] 16:18:21
+And I was doing the project on…
+
+[Clay-094-LG02] 16:18:24
+Developing an application for caregivers of people suffering from severe mental illness.
+
+[Clay-094-LG02] 16:18:29
+I… I interviewed caregivers of these people.
+
+[Clay-094-LG02] 16:18:32
+I learned about the pain problems.
+
+[Clay-094-LG02] 16:18:36
+What is the need? What upsets them with an
+
+[Clay-094-LG02] 16:18:41
+I had jot all that down.
+
+[Clay-094-LG02] 16:18:45
+You might not be able to…
+
+[Clay-094-LG02] 16:18:47
+We help thousands of customers, but even if you meet
+
+[Clay-094-LG02] 16:18:51
+proportion of your customer's data you have.
+
+[Clay-094-LG02] 16:18:54
+Then you can actually figure out what the need and go
+
+[Clay-094-LG02] 16:18:58
+person is, or this target group is.
+
+[Clay-094-LG02] 16:19:01
+And later on, we convert it into a persona that I'll…
+
+[Clay-094-LG02] 16:19:04
+talk about next few slides.
+
+[Clay-094-LG02] 16:19:07
+So, objective is to develop an application
+
+[Clay-094-LG02] 16:19:11
+So, this is one of the examples, providing them with real-time guidance and support.
+
+[Clay-094-LG02] 16:19:17
+One of them goes for that is given.
+
+[Clay-094-LG02] 16:19:19
+implementing a feature, allowing students to input their references and receiving instant feedback on formatting accuracy.
+
+[Clay-094-LG02] 16:19:25
+And compliance with citation standards.
+
+[Clay-094-LG02] 16:19:29
+and the friendly interface with interactive tutorials and examples to aid students in understanding various referencing styles.
+
+[Clay-094-LG02] 16:19:36
+These objectives and goals.
+
+[Clay-094-LG02] 16:19:38
+Because this is something you'd be using for your activities today.
+
+[Clay-094-LG02] 16:19:43
+requirements are input interface for students to submit references, real-time feedback mechanisms,
+
+[Clay-094-LG02] 16:19:48
+for different things format accuracy.
+
+[Clay-094-LG02] 16:19:50
+educational resources section, the tutorial and examples.
+
+[Clay-094-LG02] 16:19:53
+and interactive features for personalized learning experience.
+
+[Clay-094-LG02] 16:20:01
+Thank you. I didn't think that it was him.
+
+[Clay-094-LG02] 16:20:03
+Uh, just in a little bit of a…
+
+[Clay-094-LG02] 16:20:06
+review on the past few slides that you looked at.
+
+[Clay-094-LG02] 16:20:09
+Uh, now, we are…
+
+[Clay-094-LG02] 16:20:12
+Are we repeating ourselves in terms of value delivery system. Have we already written that in Assignment 1?
+
+[Clay-094-LG02] 16:20:18
+my army, defining value proposition again.
+
+[Clay-094-LG02] 16:20:22
+Why do we like replicating ourselves?
+
+[Clay-094-LG02] 16:20:26
+Unless I'm one, I think…
+
+[Clay-094-LG02] 16:20:29
+In the second one, we were thinking…
+
+[Clay-094-LG02] 16:20:31
+about the overall project, not from…
+
+[Clay-094-LG02] 16:20:35
+a user-centric perspective as such, but, um, thinking about…
+
+[Clay-094-LG02] 16:20:40
+Seemed by life cycle for the project.
+
+[Clay-094-LG02] 16:20:43
+And more about system requirements.
+
+[Clay-094-LG02] 16:20:45
+But here, we move across from there to, uh, customer requirements.
+
+[Clay-094-LG02] 16:20:50
+And things like our end user, so what
+
+[Clay-094-LG02] 16:20:53
+But, uh, we actually need to provide to our end users.
+
+[Clay-094-LG02] 16:20:56
+So that's where I think the focus is shifting from project to…
+
+[Clay-094-LG02] 16:21:00
+Angelism. And so now you can add.
+
+[Clay-094-LG02] 16:21:02
+Thank you. So, that is exactly correct.
+
+[Clay-094-LG02] 16:21:05
+Other than that, if you want to refer to the assignment specifically,
+
+[Clay-094-LG02] 16:21:09
+In Assignment 1, remember, we started from the point that our projects didn't exist.
+
+[Clay-094-LG02] 16:21:14
+Also, I wanted to show that this project needs to exist, and this is how it's going to bring value as a
+
+[Clay-094-LG02] 16:21:20
+Now, in your assignment 2…
+
+[Clay-094-LG02] 16:21:23
+When you are going to read all the details in your own time, you will see that
+
+[Clay-094-LG02] 16:21:27
+It's not having the whole project in mind.
+
+[Clay-094-LG02] 16:21:29
+wants you to focus on one feature.
+
+[Clay-094-LG02] 16:21:32
+Right, one slice of that.
+
+[Clay-094-LG02] 16:21:33
+So, it's just the heart of your execution phase that we are talking about in your assignment, too.
+
+[Clay-094-LG02] 16:21:40
+Although, every now and then you may refer back to the value delivery system,
+
+[Clay-094-LG02] 16:21:45
+what you have proposed before.
+
+[Clay-094-LG02] 16:21:47
+But remember, repetitioning doesn't mean that it's a bad thing.
+
+[Clay-094-LG02] 16:21:51
+We are narrowing the work down into something that we are going to supposedly deliver within 2-3
+
+[Clay-094-LG02] 16:21:57
+four sprints. Before that, you have just designed the project.
+
+[Clay-094-LG02] 16:22:01
+for example, 12 months, but now we're talking about…
+
+[Clay-094-LG02] 16:22:06
+A few sprints. So, remember, the scope matters here.
+
+[Clay-094-LG02] 16:22:10
+Now, I listen to move on to the next slide.
+
+[Clay-094-LG02] 16:22:14
+Well, I was gonna like this one.
+
+[Clay-094-LG02] 16:22:17
+Thank you so much.
+
+[Clay-094-LG02] 16:22:19
+Problem seat name and betting statement.
+
+[Clay-094-LG02] 16:22:23
+And Athena said that, uh, it's more about the features that you're building.
+
+[Clay-094-LG02] 16:22:27
+So every detail you build must reduce that drop-off and move towards completion.
+
+[Clay-094-LG02] 16:22:31
+And we built in Agile.
+
+[Clay-094-LG02] 16:22:33
+It's more about what is the problem, what users want.
+
+[Clay-094-LG02] 16:22:38
+the effects that you see this?
+
+[Clay-094-LG02] 16:22:40
+that we have given to you?
+
+[Clay-094-LG02] 16:22:42
+state or late?
+
+[Clay-094-LG02] 16:22:45
+evidence-based, and uh…
+
+[Clay-094-LG02] 16:22:47
+more so you can include it. So, example, the problem of API formatting.
+
+[Clay-094-LG02] 16:22:51
+So that's a problem. Effects students.
+
+[Clay-094-LG02] 16:22:56
+and affecting with your end user.
+
+[Clay-094-LG02] 16:22:58
+The impacters, lower grades, and increased reverse time. So…
+
+[Clay-094-LG02] 16:23:03
+is being put on your end user.
+
+[Clay-094-LG02] 16:23:05
+So that's probably. And then…
+
+[Clay-094-LG02] 16:23:08
+missing statement will set the target for you.
+
+[Clay-094-LG02] 16:23:11
+This prime the desired future outcome.
+
+[Clay-094-LG02] 16:23:13
+of the pilot feature, so we enable
+
+[Clay-094-LG02] 16:23:16
+To achieve, so students?
+
+[Clay-094-LG02] 16:23:18
+to achieve outcomes, so what is the outcome? Create accurate APA references with benefit.
+
+[Clay-094-LG02] 16:23:24
+quickly and with confidence. You can also…
+
+[Clay-094-LG02] 16:23:29
+have some metrics there that, uh…
+
+[Clay-094-LG02] 16:23:31
+But in the 40,000 students are facing this issue.
+
+[Clay-094-LG02] 16:23:34
+And we would aim to reduce it by 20%, so…
+
+[Clay-094-LG02] 16:23:39
+Should be heavily, uh, evidence-based, should not, uh, you should not just…
+
+[Clay-094-LG02] 16:23:43
+Jack random numbers there, but…
+
+[Clay-094-LG02] 16:23:46
+That's what your, uh, mission…
+
+[Clay-094-LG02] 16:23:49
+should set to your end users.
+
+[Clay-094-LG02] 16:23:53
+And, uh, that brings us to Persona.
+
+[Clay-094-LG02] 16:23:57
+What is the persona? It's a reflectional representation of a typical user,
+
+[Clay-094-LG02] 16:24:02
+names on real research and data.
+
+[Clay-094-LG02] 16:24:05
+It looked like we were creating persona.
+
+[Clay-094-LG02] 16:24:08
+for one person on the plane, but that one person.
+
+[Clay-094-LG02] 16:24:14
+All your users room, or at least, uh, target music group.
+
+[Clay-094-LG02] 16:24:18
+A lot of the time with user groups, if you have
+
+[Clay-094-LG02] 16:24:23
+life helps us, it hurts team members.
+
+[Clay-094-LG02] 16:24:26
+to put themselves in the user's shoes. So if you're thinking about everything, when you…
+
+[Clay-094-LG02] 16:24:30
+Focusing, guiding, further development by prioritizing features that truly matters to users.
+
+[Clay-094-LG02] 16:24:36
+And collaboration, create a shared understanding of the users across the team.
+
+[Clay-094-LG02] 16:24:41
+Until, um, it helps you really…
+
+[Clay-094-LG02] 16:24:44
+Because the…
+
+[Clay-094-LG02] 16:24:46
+By having a picture there.
+
+[Clay-094-LG02] 16:24:48
+If I can a real example that I have created a persona for one of my projects that I was talking about, um…
+
+[Clay-094-LG02] 16:24:55
+application for mental health.
+
+[Clay-094-LG02] 16:24:58
+one of my target groups, and I then went to…
+
+[Clay-094-LG02] 16:25:02
+one NGO and did a presentation.
+
+[Clay-094-LG02] 16:25:05
+But I told them different persona, but uh…
+
+[Clay-094-LG02] 16:25:08
+The people got so invested up,
+
+[Clay-094-LG02] 16:25:09
+And they've started feeling that I want to help this person, uh, be actually as a real person.
+
+[Clay-094-LG02] 16:25:15
+a fictional representation of
+
+[Clay-094-LG02] 16:25:17
+I think 10 people at the time, and I felt that, okay, you need to smaller for people.
+
+[Clay-094-LG02] 16:25:22
+sympathize to.
+
+[Clay-094-LG02] 16:25:27
+Thank you. Um, so…
+
+[Clay-094-LG02] 16:25:29
+Let me create a puzzle, and I smart system needs to support the development team. As I said, it actually helps with the communication.
+
+[Clay-094-LG02] 16:25:36
+Just another example. So, I work in a multi-stakeholder project with 27
+
+[Clay-094-LG02] 16:25:43
+the people who are talking. They have zero technical knowledge.
+
+[Clay-094-LG02] 16:25:46
+So if we go on… what they wanted was to develop a
+
+[Clay-094-LG02] 16:25:50
+application to, like, promote tourism. So that was their need.
+
+[Clay-094-LG02] 16:25:54
+Let me go and talk to them if we say we're gonna have this feature, that feature.
+
+[Clay-094-LG02] 16:25:58
+They are not gonna understand that. Instead, what we did is that we took into the tourism data,
+
+[Clay-094-LG02] 16:26:04
+And we segment them, and then we identify these are the typical sort of tourists coming into the country.
+
+[Clay-094-LG02] 16:26:11
+We create personas, and then show
+
+[Clay-094-LG02] 16:26:14
+a user journey, or, like, we're gonna talk in later.
+
+[Clay-094-LG02] 16:26:17
+How are they going to use their product? What's their experience being throughout?
+
+[Clay-094-LG02] 16:26:21
+So then it's relatively easy, non-technical people,
+
+[Clay-094-LG02] 16:26:25
+to understand what these tools…
+
+[Clay-094-LG02] 16:26:26
+I'm gonna offer, and actually get their buying from me.
+
+[Clay-094-LG02] 16:26:30
+in an early stage. So, long, short,
+
+[Clay-094-LG02] 16:26:33
+Also, luck can actually help to wear it.
+
+[Clay-094-LG02] 16:26:36
+One, it can help the development team to internalize what the requirement is and develop it.
+
+[Clay-094-LG02] 16:26:42
+Do it actually helps to communicate with your stakeholders, so they better understand, okay, this is the tool.
+
+[Clay-094-LG02] 16:26:47
+This is what it does, and this is how it can affect different user groups that we are targeting.
+
+[Clay-094-LG02] 16:26:52
+Yeah, would you? Thank you again.
+
+[Clay-094-LG02] 16:26:58
+So, building your Scrum persona.
+
+[Clay-094-LG02] 16:27:01
+life modules, as we talked about it, helps to understand your users,
+
+[Clay-094-LG02] 16:27:04
+Drive development.
+
+[Clay-094-LG02] 16:27:06
+And align the team, and then essential elements are…
+
+[Clay-094-LG02] 16:27:11
+and pain points. What motivates them?
+
+[Clay-094-LG02] 16:27:14
+14, and should actually come from your research.
+
+[Clay-094-LG02] 16:27:17
+Maybe, uh, not in this unit, that's out of his scope, too.
+
+[Clay-094-LG02] 16:27:21
+talk to real people, but…
+
+[Clay-094-LG02] 16:27:22
+When you actually do it in the industry.
+
+[Clay-094-LG02] 16:27:25
+You have to talk to real people, understand what their problems are,
+
+[Clay-094-LG02] 16:27:29
+What behaviors do they have?
+
+[Clay-094-LG02] 16:27:31
+How do they interact with technology?
+
+[Clay-094-LG02] 16:27:33
+If you are developing…
+
+[Clay-094-LG02] 16:27:36
+a pronoun for someone.
+
+[Clay-094-LG02] 16:27:38
+I don't have a lot of technical experience.
+
+[Clay-094-LG02] 16:27:41
+population, their behavior would be different to somebody who is younger, or in teenage,
+
+[Clay-094-LG02] 16:27:47
+and was, like, born with the wife.
+
+[Clay-094-LG02] 16:27:51
+We had a question last semester.
+
+[Clay-094-LG02] 16:27:57
+You want to talk about it, or you want me to talk about it?
+
+[Clay-094-LG02] 16:28:00
+Okay. So the question that appeared last semester, Anastasia was very curious about is that if
+
+[Clay-094-LG02] 16:28:07
+If there is actual people to talk to, why do we create personas? If we create persona,
+
+[Clay-094-LG02] 16:28:13
+Why do we need to talk to people? So…
+
+[Clay-094-LG02] 16:28:16
+What's, what's, what's this about?
+
+[Clay-094-LG02] 16:28:18
+Yeah, because, um, I actually work with these, uh, agile environment, but
+
+[Clay-094-LG02] 16:28:24
+Honestly, maybe because it was a financial sector,
+
+[Clay-094-LG02] 16:28:29
+It's so on us, and uh…
+
+[Clay-094-LG02] 16:28:32
+Maybe it was a mix of techniques. Now I realized it, yeah, maybe our own style, something else.
+
+[Clay-094-LG02] 16:28:37
+But we did prove everything in terms of these problem statements.
+
+[Clay-094-LG02] 16:28:43
+And that's why it was unusual for me. If I know my real data.
+
+[Clay-094-LG02] 16:28:48
+Yeah, I mean, like, what I actually need.
+
+[Clay-094-LG02] 16:28:53
+I didn't, uh, create any personas.
+
+[Clay-094-LG02] 16:28:56
+This was our conversation, but now it's, of course clear that…
+
+[Clay-094-LG02] 16:29:00
+In real life, it seems unclear for someone to
+
+[Clay-094-LG02] 16:29:04
+There's no problem in discussing that.
+
+[Clay-094-LG02] 16:29:06
+And I have to admit that I still find it a bit strange myself as well.
+
+[Clay-094-LG02] 16:29:11
+But remember, sometimes we don't have access to a lot of our audience, right? A lot of end users, we may never get to talk to.
+
+[Clay-094-LG02] 16:29:19
+For some of the data collection that has happened through surveys, past experiences, logs,
+
+[Clay-094-LG02] 16:29:25
+survey the questionnaires, anything.
+
+[Clay-094-LG02] 16:29:28
+All of those informed what we are doing, and also inform how we shape our personas, so these are based on actual
+
+[Clay-094-LG02] 16:29:35
+people's experiences.
+
+[Clay-094-LG02] 16:29:38
+that we can't always interact and communicate with them, so…
+
+[Clay-094-LG02] 16:29:41
+create these personas to remember.
+
+[Clay-094-LG02] 16:29:44
+And, uh, remembering is actually more challenging than you would think, even if you are still young.
+
+[Clay-094-LG02] 16:29:49
+As you get busier.
+
+[Clay-094-LG02] 16:29:52
+It will get harder to remember what was the point, or what was the idea that we are working on, so we create the personas to keep the memory fresh.
+
+[Clay-094-LG02] 16:30:01
+Also, this way, we give all those stories…
+
+[Clay-094-LG02] 16:30:05
+presentation, so this person represents that person.
+
+[Clay-094-LG02] 16:30:08
+And I can recall how it was helping me, or how it is supposed to work.
+
+[Clay-094-LG02] 16:30:14
+For this person instead of the other person.
+
+[Clay-094-LG02] 16:30:16
+So, it kind of helps us to be on track. Of course, when you create your product, you still need real people
+
+[Clay-094-LG02] 16:30:23
+Alright, so we get back to real people.
+
+[Clay-094-LG02] 16:30:27
+as we need, but…
+
+[Clay-094-LG02] 16:30:29
+Constantly having real people in your office when you're developing your product is not very feasible.
+
+[Clay-094-LG02] 16:30:34
+As you can't imagine, right?
+
+[Clay-094-LG02] 16:30:36
+So you create a persona to…
+
+[Clay-094-LG02] 16:30:39
+build up the story and build up the
+
+[Clay-094-LG02] 16:30:42
+As you thought. Sorry that we are having these external conversations, but these are all stuff that
+
+[Clay-094-LG02] 16:30:47
+has been asked for, so I think it could be, uh, worse disgusting.
+
+[Clay-094-LG02] 16:30:51
+Thank you, Zemaz. Can I get just 30 seconds? It's a macro.
+
+[Clay-094-LG02] 16:30:55
+of humanizing that data point.
+
+[Clay-094-LG02] 16:30:57
+If you just focus on the go-out,
+
+[Clay-094-LG02] 16:31:00
+Collect the data, and then look at the data, and…
+
+[Clay-094-LG02] 16:31:03
+develop the product for us each and every person is just a number.
+
+[Clay-094-LG02] 16:31:08
+By the moment we create that persona,
+
+[Clay-094-LG02] 16:31:12
+We give that data point a human face, so we can easily relate back.
+
+[Clay-094-LG02] 16:31:17
+At the same time, when we talk to different people, there are pain points
+
+[Clay-094-LG02] 16:31:22
+is that different, but what we are
+
+[Clay-094-LG02] 16:31:25
+More generalizable product.
+
+[Clay-094-LG02] 16:31:27
+So, if we try to skip to individual personalities, uh…
+
+[Clay-094-LG02] 16:31:32
+Product is try to…
+
+[Clay-094-LG02] 16:31:35
+It will go all over the place, because we try to address all the
+
+[Clay-094-LG02] 16:31:38
+pain points. But the moment we
+
+[Clay-094-LG02] 16:31:40
+We basically can narrow down the key pain points for a key group of people.
+
+[Clay-094-LG02] 16:31:46
+So it will actually help
+
+[Clay-094-LG02] 16:31:49
+scope the project well.
+
+[Clay-094-LG02] 16:31:52
+That's an advantage that I see in creating a persona.
+
+[Clay-094-LG02] 16:31:56
+Thank you, thank you for, uh, discussion for everybody, actually, very nice.
+
+[Clay-094-LG02] 16:32:03
+Now, there's a case study.
+
+[Clay-094-LG02] 16:32:04
+About my aunt when, um, postgraduate ID student, like one of your guys.
+
+[Clay-094-LG02] 16:32:09
+Managing multiple academic deadlines, research projects, and group collaborations.
+
+[Clay-094-LG02] 16:32:14
+The cutting task management app helps with basic organization, but as workloads increases,
+
+[Clay-094-LG02] 16:32:20
+A new challenge emerges that affects productivity, time management, and focus.
+
+[Clay-094-LG02] 16:32:26
+I've already, uh, task management app.
+
+[Clay-094-LG02] 16:32:28
+But, you know, it's not helping.
+
+[Clay-094-LG02] 16:32:32
+What are the new developments?
+
+[Clay-094-LG02] 16:32:33
+has increased, requiring integration with multiple university platforms.
+
+[Clay-094-LG02] 16:32:39
+struggles with prioritizing tasks due to unclear deadlines, categorization finds it difficult to
+
+[Clay-094-LG02] 16:32:44
+transfer project contributions in the efficient way.
+
+[Clay-094-LG02] 16:32:47
+Uh, you can understand in group projects is hard to track.
+
+[Clay-094-LG02] 16:32:51
+looking what, in what capacity?
+
+[Clay-094-LG02] 16:32:54
+Privile's AI-driven task recommendations to improve study planning.
+
+[Clay-094-LG02] 16:32:57
+So that is new development that…
+
+[Clay-094-LG02] 16:33:01
+That could help Maya and students like Maya?
+
+[Clay-094-LG02] 16:33:04
+That brings you to Activity 1, Persona Deep Dive.
+
+[Clay-094-LG02] 16:33:08
+I can write it to you one template using, uh, the Atlassian template. You have to develop
+
+[Clay-094-LG02] 16:33:14
+a DBA persona for Maya to understand her needs, frustrations, and behaviors.
+
+[Clay-094-LG02] 16:33:19
+students like Maya.
+
+[Clay-094-LG02] 16:33:22
+in managing academic challenges.
+
+[Clay-094-LG02] 16:33:25
+How does expanding Myers persona help you better understand user needs?
+
+[Clay-094-LG02] 16:33:29
+So if you think about what she needs, or what is her pain points?
+
+[Clay-094-LG02] 16:33:34
+understanding pain points helps in writing stronger user stories.
+
+[Clay-094-LG02] 16:33:38
+So, you can go to this template,
+
+[Clay-094-LG02] 16:33:42
+um…
+
+[Clay-094-LG02] 16:33:45
+the template is here in the slides.
+
+[Clay-094-LG02] 16:33:48
+And then this link would actually provide you, uh, to write some stuff about the persona.
+
+[Clay-094-LG02] 16:33:55
+When you presented to us in assignment, you can use one of the templates.
+
+[Clay-094-LG02] 16:33:59
+And we can start the activity at this location.
+
+[Clay-094-LG02] 16:34:05
+Online, online team can, uh, open breakout rooms.
+
+[Tasdik Hasan] 16:34:07
+Yes, Romana is creating breakout rooms.
+
+[Tasdik Hasan] 16:34:28
+I can't see the breakout rooms yet. Um, so Lemon, um, is it open?
+
+[Rumana Ahmed] 16:34:33
+Because on my end, there is no breakout room function. Maybe co-host.
+
+[Tasdik Hasan] 16:34:37
+Or can you… can you please… yeah, can you please
+
+[Shaambhavi Sivappugaz] 16:49:26
+Uh, yeah, I'll share my screen.
+
+[Clay-094-LG02] 16:49:32
+You have to go ahead.
+
+[Shaambhavi Sivappugaz] 16:49:35
+Uh, I'll be able to send a request through Sharma screen.
+
+[Shaambhavi Sivappugaz] 16:49:39
+I'm not able to replace it.
+
+[Sulaiman Al Sheibani] 16:49:45
+It's okay if you can just go ahead. Oh.
+
+[Shaambhavi Sivappugaz] 16:49:49
+Uh, or maybe I'll just explain with what I just wrote.
+
+[Sulaiman Al Sheibani] 16:49:57
+Yep, go ahead.
+
+[Clay-094-LG02] 16:49:58
+Yes. I agree.
+
+[Shaambhavi Sivappugaz] 16:49:58
+Sure. So, the background is, uh, Maya is actually a second-year student, so she's struggling to balance between the academics and part-time work.
+
+[Shaambhavi Sivappugaz] 16:50:07
+She's ambitious, but she often feels overwhelmed by academic pressure.
+
+[Shaambhavi Sivappugaz] 16:50:11
+So, the goals are to achieve her good grades and maintain a strong GPA, and develop the technical skills for future jobs, and to manage the time efficiently between her study, work, and personal life.
+
+[Shaambhavi Sivappugaz] 16:50:24
+So, she's actually needing a clear guidance on assignments and expectation, and
+
+[Shaambhavi Sivappugaz] 16:50:29
+She's actually struggling to find the tools for time management and task prioritization, and also the academic resources and supports should be easily accessible.
+
+[Shaambhavi Sivappugaz] 16:50:38
+So, the frustrations which are being led to her are difficulty on understanding the complex topics without guidance, uh, lack of personalized support from the instructions.
+
+[Shaambhavi Sivappugaz] 16:50:49
+Also, she seems overwhelmed because of the workload. So, the behaviors are, uh, using the online resources like YouTubes or forums, or any other Udemy sites to learn.
+
+[Shaambhavi Sivappugaz] 16:51:00
+Further, and then, um, relies on reminders, but she actually ignores them.
+
+[Shaambhavi Sivappugaz] 16:51:05
+Uh, she prefers more kind of visual and interactive learning methods. So, what we can do is, we can, like, send her gentle notifications.
+
+[Shaambhavi Sivappugaz] 16:51:14
+Uh, and then if she's, like, ignoring the notifications, we can then, uh,
+
+[Shaambhavi Sivappugaz] 16:51:19
+allow her to snooze it, and then, yeah, have her reminder checked for that. And also, schedule some customized timetable for her, so…
+
+[Shaambhavi Sivappugaz] 16:51:27
+This is what I'm part of.
+
+[Sulaiman Al Sheibani] 16:51:30
+Yeah, so… so, yeah, I… I like the idea of…
+
+[Clay-094-LG02] 16:51:31
+Um, but very good.
+
+[Sulaiman Al Sheibani] 16:51:34
+She used the reminder on the persona.
+
+[Sulaiman Al Sheibani] 16:51:38
+And then transferring that reminder as a notification to a feature.
+
+[Sulaiman Al Sheibani] 16:51:42
+So, there is a connection here.
+
+[Sulaiman Al Sheibani] 16:51:44
+And then link it to the pain point as well. Why? Because the user forgetting some
+
+[Sulaiman Al Sheibani] 16:51:50
+there's some issue. So there's a connection between what is happening…
+
+[Sulaiman Al Sheibani] 16:51:55
+What does the user want, and how are we transferring they to…
+
+[Sulaiman Al Sheibani] 16:51:58
+to the user story later on, but…
+
+[Sulaiman Al Sheibani] 16:52:01
+there's… there's a good connection, understanding what the purpose of
+
+[Sulaiman Al Sheibani] 16:52:04
+persona, Fahin.
+
+[Clay-094-LG02] 16:52:08
+Thank you so much. Yeah, that's a very good job.
+
+[Clay-094-LG02] 16:52:10
+how, uh, you've made the link shambling from beginning to end.
+
+[Clay-094-LG02] 16:52:14
+Also, uh, behaviors like Udemy, uh, your personas using Udemy,
+
+[Clay-094-LG02] 16:52:20
+Could also inspire you to, um…
+
+[Clay-094-LG02] 16:52:22
+have interactive or visual designs like that.
+
+[Clay-094-LG02] 16:52:24
+So, it's good that you have covered most of the angles.
+
+[Clay-094-LG02] 16:52:29
+Just a small point to add here. When we create the persona, because it's a…
+
+[Clay-094-LG02] 16:52:33
+It's a hypothetical character, based on my user group.
+
+[Clay-094-LG02] 16:52:36
+So, the pain points, there might be cases that they're actually doing
+
+[Clay-094-LG02] 16:52:41
+something to work on. It's not that up.
+
+[Clay-094-LG02] 16:52:45
+Software, the solution don't fix it. They might have
+
+[Clay-094-LG02] 16:52:48
+doing something right now to…
+
+[Clay-094-LG02] 16:52:50
+get… get out of that pain point. So when you…
+
+[Clay-094-LG02] 16:52:53
+go through their story, you'll be able to
+
+[Clay-094-LG02] 16:52:56
+to identify what they are specifically doing. For example, I can give an example from
+
+[Clay-094-LG02] 16:53:00
+One of the soft chairs that we developed that probably fit. When we talk to the students, what we realize is that they say,
+
+[Clay-094-LG02] 16:53:07
+little bits and pieces of feedback.
+
+[Clay-094-LG02] 16:53:09
+In separate folders, so they can access everything in one place.
+
+[Clay-094-LG02] 16:53:14
+That pain point was that they can't
+
+[Clay-094-LG02] 16:53:16
+access all their feedback in one place, because it's scattered all
+
+[Clay-094-LG02] 16:53:21
+How they overcome that?
+
+[Clay-094-LG02] 16:53:21
+Download the feedback, put it into a folder, so they go there.
+
+[Clay-094-LG02] 16:53:25
+So when we translate that into the solution,
+
+[Clay-094-LG02] 16:53:30
+The, uh, uh, idea is that the user should be able to access all their feedback in one place.
+
+[Clay-094-LG02] 16:53:35
+So, my point being is that…
+
+[Clay-094-LG02] 16:53:38
+that we went through personas, we'll be basically able to identify what they are actually currently doing.
+
+[Clay-094-LG02] 16:53:45
+come to pinpoint, and then embed that
+
+[Clay-094-LG02] 16:53:47
+into the design, so their uptake is higher.
+
+[Clay-094-LG02] 16:53:52
+Thank you, Madame.
+
+[Clay-094-LG02] 16:53:55
+Now, we'll move on.
+
+[Clay-094-LG02] 16:53:57
+Do you do any mapping?
+
+[Clay-094-LG02] 16:53:59
+Once you have created your persona, you…
+
+[Clay-094-LG02] 16:54:02
+I'm having a persona would interact with the product over time.
+
+[Clay-094-LG02] 16:54:07
+And…
+
+[Clay-094-LG02] 16:54:09
+define who is the persona, what do the actions?
+
+[Clay-094-LG02] 16:54:13
+So first date would be awareness.
+
+[Clay-094-LG02] 16:54:15
+about your product, or…
+
+[Clay-094-LG02] 16:54:19
+If you're creating an app.
+
+[Clay-094-LG02] 16:54:22
+Tell them about it. And onboarding.
+
+[Clay-094-LG02] 16:54:25
+How would you, um…
+
+[Clay-094-LG02] 16:54:27
+introduce them in their life, the website or solution that you have proposed
+
+[Clay-094-LG02] 16:54:33
+They're telling you it look like.
+
+[Clay-094-LG02] 16:54:36
+It means nothing with it every day of what they will interact with for.
+
+[Clay-094-LG02] 16:54:40
+For referencing, in this case,
+
+[Clay-094-LG02] 16:54:43
+How do they use it? And problem solving.
+
+[Clay-094-LG02] 16:54:47
+They are interacting with it to solve its problem.
+
+[Clay-094-LG02] 16:54:52
+What pain points is it addressing?
+
+[Clay-094-LG02] 16:54:55
+then how does this exist? So…
+
+[Clay-094-LG02] 16:54:59
+vendors, your user or your persona stop?
+
+[Clay-094-LG02] 16:55:02
+It's nothing that this application that you have proposed.
+
+[Clay-094-LG02] 16:55:05
+So, in journey mapping, you list user actions and feelings. What are they doing?
+
+[Clay-094-LG02] 16:55:09
+How did they feel? Are they confused? Are they frustrated and satisfied? Also, they would feel various feelings from start to end. Once, uh, if they are
+
+[Clay-094-LG02] 16:55:19
+having a problem, and they are trying to solve that pain point.
+
+[Clay-094-LG02] 16:55:23
+They might start off with, uh, overwhelmed, as Shambhuvi was mentioning, that Maya is overwhelmed.
+
+[Clay-094-LG02] 16:55:30
+a lot of deadlines, but by the end,
+
+[Clay-094-LG02] 16:55:32
+And the solution is proposed to her, she will end up leaving satisfied.
+
+[Clay-094-LG02] 16:55:36
+So, when one pain points, where do they struggle?
+
+[Clay-094-LG02] 16:55:40
+We'll close them down, and then link to backlog.
+
+[Clay-094-LG02] 16:55:42
+Highlight virtue of the stories, address pain points.
+
+[Clay-094-LG02] 16:55:46
+Life is important. So,
+
+[Clay-094-LG02] 16:55:49
+Think of what exactly they are struggling with.
+
+[Clay-094-LG02] 16:55:51
+And ensure that Agile teams focus on real user needs, so that's what…
+
+[Clay-094-LG02] 16:55:56
+It will all come from your backlog.
+
+[Clay-094-LG02] 16:55:59
+First, you will create your backlog in Agile, where everything you would
+
+[Clay-094-LG02] 16:56:03
+You need to develop for this product.
+
+[Clay-094-LG02] 16:56:06
+would be placed, and you have to see that how…
+
+[Clay-094-LG02] 16:56:09
+That is being translated to user names.
+
+[Clay-094-LG02] 16:56:13
+Helps prioritize high-impact backup items. So, we'll talk about prioritization later on.
+
+[Clay-094-LG02] 16:56:17
+In this lecture, and improves our workshop.
+
+[Clay-094-LG02] 16:56:21
+Influenced customer satisfaction by addressing pain points.
+
+[Clay-094-LG02] 16:56:26
+link that they provided to you, and…
+
+[Clay-094-LG02] 16:56:28
+We're doing in the next activity for that.
+
+[Clay-094-LG02] 16:56:34
+See, Sarah, uh, she decides
+
+[Clay-094-LG02] 16:56:36
+looking up movies on phone.
+
+[Clay-094-LG02] 16:56:39
+But the matter with going to the movies, she's excited to go out for tonight, and we'll meet her friends at the theater.
+
+[Clay-094-LG02] 16:56:44
+Expectations are great to me.
+
+[Clay-094-LG02] 16:56:48
+So that's what the expectation is before she left for movies from her house.
+
+[Clay-094-LG02] 16:56:52
+She looks up, movies on phone, decides what movie to see, and which theater to go to.
+
+[Clay-094-LG02] 16:56:57
+I think it's online from phone.
+
+[Clay-094-LG02] 16:56:59
+I wonder if I can find a closer theater.
+
+[Clay-094-LG02] 16:57:05
+Um, as she goes…
+
+[Clay-094-LG02] 16:57:07
+into traveling. Her mood is going up, her, uh…
+
+[Clay-094-LG02] 16:57:11
+Engagement level is going up.
+
+[Clay-094-LG02] 16:57:14
+She's driving to the movie theater, stands in line, and buys for fun.
+
+[Clay-094-LG02] 16:57:18
+Find seat next to a friend. So here, her engagement is going down, because she experienced traffic on the way
+
+[Clay-094-LG02] 16:57:25
+And then she's not able to find her friend, so, uh…
+
+[Clay-094-LG02] 16:57:29
+and then mood might be going down as well.
+
+[Clay-094-LG02] 16:57:32
+When experiencing teams watching movies, and she's able to relax, so that's the highest engagement you can say, that's the highest, uh, excitement or…
+
+[Clay-094-LG02] 16:57:40
+happy feeling that you'll be having.
+
+[Clay-094-LG02] 16:57:42
+Underground, but he had the theater drives home,
+
+[Clay-094-LG02] 16:57:45
+And it's so late, uh, I have to get up early. Don't be all too late.
+
+[Clay-094-LG02] 16:57:51
+That's it. Our engagement, or our mood comes down.
+
+[Clay-094-LG02] 16:57:55
+to having to think about waking up the next day.
+
+[Clay-094-LG02] 16:57:58
+So, think about this, about Maya now.
+
+[Clay-094-LG02] 16:58:00
+Create a customer journey map.
+
+[Clay-094-LG02] 16:58:03
+Madly, the journey.
+
+[Clay-094-LG02] 16:58:04
+Using the template that we have shared with you, if you cannot open the template, that's fine.
+
+[Clay-094-LG02] 16:58:09
+You basically have to write about awareness. How does Maya discover this edition tools?
+
+[Clay-094-LG02] 16:58:16
+that onboarding. What are Maya's first steps when using the tool?
+
+[Clay-094-LG02] 16:58:19
+Usage? What key actions does Maya take?
+
+[Clay-094-LG02] 16:58:22
+I'm sorry, somebody else was supposed to have activated us.
+
+[Clay-094-LG02] 16:58:27
+take daily to manage citations.
+
+[Clay-094-LG02] 16:58:32
+pain points? What challenges does Maya face when formatting her research and agile enhancements?
+
+[Clay-094-LG02] 16:58:37
+How can banks of guidance improve Maya's experience?
+
+[Clay-094-LG02] 16:58:41
+take 10 minutes. We can also put up
+
+[Clay-094-LG02] 16:58:44
+Impact on the screen now, for people
+
+[Clay-094-LG02] 16:58:46
+You see, and in the breakout rooms, uh, your tutors can show you the template as well.
+
+[Clay-094-LG02] 16:58:53
+inside the timer?
+
+[Tasdik Hasan] 16:58:59
+I'm opening the groups now.
+
+[Clay-094-LG02] 17:10:28
+took it in 3 stages, the first being the awareness. So before they're aware of the tool, they are suffering from project inefficiency and the time management problem.
+
+[Clay-094-LG02] 17:10:37
+Those are frustration.
+
+[Clay-094-LG02] 17:10:39
+And, uh, they'll be searching for the tool.
+
+[Clay-094-LG02] 17:10:41
+which will provide satisfaction when they find that, when they find our tool and find it easier.
+
+[Clay-094-LG02] 17:10:47
+Just easier than their previous tool.
+
+[Clay-094-LG02] 17:10:49
+Then to the onboarding section.
+
+[Clay-094-LG02] 17:10:51
+They may face frustration from usage difficulty.
+
+[Clay-094-LG02] 17:10:54
+And from the fact that it has been a new tool.
+
+[Clay-094-LG02] 17:10:57
+Then, after the onboarding difficulty,
+
+[Clay-094-LG02] 17:11:00
+Once they got into actual usage,
+
+[Clay-094-LG02] 17:11:03
+You'll find the new contribution tracking, the integration, and the AI tool.
+
+[Clay-094-LG02] 17:11:08
+Which addressed their original pain points of task presentation,
+
+[Clay-094-LG02] 17:11:12
+the conversions ranking and the productivity issue. Those will provide further satisfaction for the user.
+
+[Clay-094-LG02] 17:11:21
+And, uh… okay, so it ends…
+
+[Clay-094-LG02] 17:11:25
+I'll do the satisfaction heals.
+
+[Clay-094-LG02] 17:11:28
+That's good. Thank you. So, I like that how you, um…
+
+[Clay-094-LG02] 17:11:32
+But from backstory to, um…
+
+[Clay-094-LG02] 17:11:36
+to your satisfaction.
+
+[Clay-094-LG02] 17:11:37
+And, um…
+
+[Clay-094-LG02] 17:11:40
+You can also, uh, emphasize more on, uh,
+
+[Clay-094-LG02] 17:11:43
+emotions, like, what pain points…
+
+[Clay-094-LG02] 17:11:46
+She's feeling, in the beginning,
+
+[Clay-094-LG02] 17:11:50
+I think you mentioned something.
+
+[Clay-094-LG02] 17:11:52
+Frustration. And in the end, and while doing it, maybe she's feeling…
+
+[Clay-094-LG02] 17:11:57
+Okay, now she's feeling, um…
+
+[Clay-094-LG02] 17:11:59
+believed that the sheets are using it, and in the end, she's…
+
+[Clay-094-LG02] 17:12:03
+satisfied, so you can think more about, uh…
+
+[Clay-094-LG02] 17:12:06
+emotions. Can I, can I add here? So, just to give a clarity, I'll take the usage part here.
+
+[Clay-094-LG02] 17:12:13
+So what are the key actions does Maya take daily to manage citations? So that's a task
+
+[Clay-094-LG02] 17:12:19
+point A to point B.
+
+[Clay-094-LG02] 17:12:21
+We can list out different tasks, subtasks Maya do, in terms of identifying and
+
+[Clay-094-LG02] 17:12:27
+manage citations. So the first thing, she needs to go and…
+
+[Clay-094-LG02] 17:12:31
+find the library page.
+
+[Clay-094-LG02] 17:12:34
+Write down some keywords and find it.
+
+[Clay-094-LG02] 17:12:36
+And then go to each and every…
+
+[Clay-094-LG02] 17:12:39
+Uh, uh…
+
+[Clay-094-LG02] 17:12:41
+reference, and identify the citation.
+
+[Clay-094-LG02] 17:12:44
+Third step, copy and paste it to a document.
+
+[Clay-094-LG02] 17:12:49
+plan, and go and refer to the library page to identify the… how to do it in APS-7.
+
+[Clay-094-LG02] 17:12:56
+Fifth step that they… she…
+
+[Clay-094-LG02] 17:13:00
+Reformat the reference. So I just break it down.
+
+[Clay-094-LG02] 17:13:04
+usage part into different steps.
+
+[Clay-094-LG02] 17:13:07
+Once you identify the different steps, you can basically
+
+[Clay-094-LG02] 17:13:11
+the emotions as Farhin said.
+
+[Clay-094-LG02] 17:13:12
+So the first one is going to the library page and searching for it.
+
+[Clay-094-LG02] 17:13:19
+You assign that, so that's a pain point.
+
+[Clay-094-LG02] 17:13:24
+Maybe once she goes and reads the library, that's also another frustrating point.
+
+[Clay-094-LG02] 17:13:29
+So, likewise, you can…
+
+[Clay-094-LG02] 17:13:35
+Assign different emotions for each of these tasks.
+
+[Clay-094-LG02] 17:13:39
+Because we identify the steps as subtask 1, 2, 3, 4.
+
+[Clay-094-LG02] 17:13:44
+then it's easier for us to draw the line, or draw…
+
+[Clay-094-LG02] 17:13:48
+the journey, Maya goes from identifying the
+
+[Clay-094-LG02] 17:13:53
+citation to the point that
+
+[Clay-094-LG02] 17:13:55
+that she, uh, formatted.
+
+[Clay-094-LG02] 17:13:57
+And then we identify the pain points,
+
+[Clay-094-LG02] 17:14:01
+Basically, you can…
+
+[Clay-094-LG02] 17:14:03
+Uh, think about how we can
+
+[Clay-094-LG02] 17:14:06
+address these pain points in our solution.
+
+[Clay-094-LG02] 17:14:08
+So, the purpose of designing our submission, as I said earlier, not just to address these pain points,
+
+[Clay-094-LG02] 17:14:15
+There are ups in my journey as well, so when we give…
+
+[Clay-094-LG02] 17:14:20
+solution, we need to…
+
+[Clay-094-LG02] 17:14:21
+And just all that we need to cater to all of them.
+
+[Clay-094-LG02] 17:14:25
+The idea is not your solution, addressed not only
+
+[Clay-094-LG02] 17:14:29
+the pain points, but also the
+
+[Clay-094-LG02] 17:14:32
+So, she have a smoother cup?
+
+[Clay-094-LG02] 17:14:35
+Which you are. Thank you, Miguel.
+
+[Clay-094-LG02] 17:14:37
+So, I thought, you think about your persona?
+
+[Clay-094-LG02] 17:14:44
+for the needs and pain points, frustrations.
+
+[Clay-094-LG02] 17:14:47
+From your persona would come to…
+
+[Clay-094-LG02] 17:14:49
+Customer journey.
+
+[Clay-094-LG02] 17:14:51
+you would take those needs off.
+
+[Clay-094-LG02] 17:14:53
+Who have, again, come from your target audience, so…
+
+[Clay-094-LG02] 17:14:56
+let's say 10, 15 customers have made one persona.
+
+[Clay-094-LG02] 17:15:00
+Their needs and wants have come together, and now…
+
+[Clay-094-LG02] 17:15:03
+You have put those needs, frustration in a customer journey.
+
+[Clay-094-LG02] 17:15:08
+And elaborated more.
+
+[Clay-094-LG02] 17:15:10
+You can understand how it's all connected to one another.
+
+[Clay-094-LG02] 17:15:14
+Moving on…
+
+[Clay-094-LG02] 17:15:18
+planning. So…
+
+[Clay-094-LG02] 17:15:21
+Planning is how it's different. We were talking about in the beginning.
+
+[Clay-094-LG02] 17:15:25
+and development approach.
+
+[Clay-094-LG02] 17:15:28
+Another approach is where the project team conducts iterations, some planning occurs upfront to establish release plans, and further planning occurs at the beginning of each iteration,
+
+[Clay-094-LG02] 17:15:36
+So, semas pointing out that in the beginning, that
+
+[Clay-094-LG02] 17:15:40
+You have to come again, and plan again, and again.
+
+[Clay-094-LG02] 17:15:43
+Because you are releasing your product in different sprints, different iterations.
+
+[Clay-094-LG02] 17:15:47
+descriptions of work got identified in the product and sprint backlogs.
+
+[Clay-094-LG02] 17:15:51
+More detailed work documented and technical stories and associated tasks.
+
+[Clay-094-LG02] 17:15:54
+So you also estimate a velocity or capacity for each sprint.
+
+[Clay-094-LG02] 17:15:58
+based on how many team members are available.
+
+[Clay-094-LG02] 17:16:01
+how much they can work in a day.
+
+[Clay-094-LG02] 17:16:04
+So, for example, 6 hours per day would equal to a point.
+
+[Clay-094-LG02] 17:16:08
+So 36 hours of effort would equal 6 points.
+
+[Clay-094-LG02] 17:16:12
+And we learn more about velocity next week.
+
+[Clay-094-LG02] 17:16:19
+You have seen this before, we have done this for first assignment as well.
+
+[Clay-094-LG02] 17:16:26
+So it's similar to that, and this is the primary focus of the Scrum Master in Agile setting.
+
+[Clay-094-LG02] 17:16:34
+And help align team goals as…
+
+[Clay-094-LG02] 17:16:37
+We have already learned about it in previous weeks.
+
+[Clay-094-LG02] 17:16:40
+Some muscle facilitate the working agreement development meeting.
+
+[Clay-094-LG02] 17:16:45
+a positive icebreaker, so there will be a kickoff meeting, introducing the concept.
+
+[Clay-094-LG02] 17:16:48
+brainstorming categories, discussing and finalizing with the team both.
+
+[Clay-094-LG02] 17:16:52
+For unanimous agreement.
+
+[Clay-094-LG02] 17:16:54
+And even now, if you are also working in your groups, group assignments,
+
+[Clay-094-LG02] 17:16:58
+And sometimes they have conflicts, so you should always refer to your working agreement.
+
+[Clay-094-LG02] 17:17:03
+How did you actually propose if there would be a conflict?
+
+[Clay-094-LG02] 17:17:07
+What would you do to resolve it?
+
+[Clay-094-LG02] 17:17:11
+Something must listen from, uh, last week we saw this, so…
+
+[Clay-094-LG02] 17:17:16
+Planning, execution, and closing. First thing with the product background.
+
+[Clay-094-LG02] 17:17:19
+As we talked about, product owner creates
+
+[Clay-094-LG02] 17:17:21
+Prioritize wish list or backlog, everything that you need to create
+
+[Clay-094-LG02] 17:17:26
+Let's say the citation tool would go in product background,
+
+[Clay-094-LG02] 17:17:29
+And from there, whatever is possible in the current sprint would move
+
+[Clay-094-LG02] 17:17:32
+the Sprint backlog.
+
+[Clay-094-LG02] 17:17:36
+If you go into execution, teams will have…
+
+[Clay-094-LG02] 17:17:39
+from meetings during each 2-4 week sprint,
+
+[Clay-094-LG02] 17:17:42
+that you would discuss.
+
+[Clay-094-LG02] 17:17:45
+We will discuss what are you doing,
+
+[Clay-094-LG02] 17:17:47
+From Master usually discuss this, what do you…
+
+[Clay-094-LG02] 17:17:50
+What did you do yesterday? What are you gonna do today? And what… a training blocker?
+
+[Clay-094-LG02] 17:17:55
+That is, avoiding you to complete your development.
+
+[Clay-094-LG02] 17:18:00
+Last different results in a useful…
+
+[Clay-094-LG02] 17:18:02
+So once your sprint is done…
+
+[Clay-094-LG02] 17:18:04
+You have something tangible.
+
+[Clay-094-LG02] 17:18:06
+issue to your client, get some feedback,
+
+[Clay-094-LG02] 17:18:09
+have a retrospective meetings, so before…
+
+[Clay-094-LG02] 17:18:12
+You'll have to review, a sprint review, and then have sprint retrospective.
+
+[Clay-094-LG02] 17:18:16
+in your team to revise the next.
+
+[Clay-094-LG02] 17:18:20
+strength backlog.
+
+[Clay-094-LG02] 17:18:25
+Planning, ethics, and features. So, what are epics?
+
+[Clay-094-LG02] 17:18:30
+Is it any important for you, for your assignment as well, to learn what are epics?
+
+[Clay-094-LG02] 17:18:34
+Having a large body for work that can be broken down into smaller tasks or stories.
+
+[Clay-094-LG02] 17:18:38
+And data present high-level initiatives that span multiple sprints or iterations.
+
+[Clay-094-LG02] 17:18:42
+Epix had to organize and prioritize work within a…
+
+[Clay-094-LG02] 17:18:45
+project or product.
+
+[Clay-094-LG02] 17:18:47
+undefined features, features are distinct components or functionalities of a product or system.
+
+[Clay-094-LG02] 17:18:53
+They are typically smaller in scope than epics, but larger than user stories.
+
+[Clay-094-LG02] 17:18:58
+These representatives related news stories that contribute to achieving a specific goal.
+
+[Clay-094-LG02] 17:19:02
+or delivering value to the end user.
+
+[Clay-094-LG02] 17:19:04
+So, um, let's say if you're developing a messaging app,
+
+[Clay-094-LG02] 17:19:10
+to be divided into different epochs, so maybe some text messages…
+
+[Clay-094-LG02] 17:19:16
+to be one they pick, or, uh…
+
+[Clay-094-LG02] 17:19:18
+doing voice calls could be Winnipeg.
+
+[Clay-094-LG02] 17:19:21
+And it would be several features inside that, how you propose that.
+
+[Clay-094-LG02] 17:19:25
+how we would develop that. Can I ask a question? Yeah. So, is it one epic equals one feature, or one feature have multiple epics, or one epic have multiple features? So, one epic can have multiple features?
+
+[Clay-094-LG02] 17:19:40
+I think you can think of it as a high-level requirement. And then, with each feature, you would break it down into
+
+[Clay-094-LG02] 17:19:47
+If you take an example from that citation app, what would be your potential epic?
+
+[Clay-094-LG02] 17:19:53
+So, citation being…
+
+[Clay-094-LG02] 17:19:56
+In other… in a referencing…
+
+[Clay-094-LG02] 17:19:59
+On our website.
+
+[Clay-094-LG02] 17:20:01
+If it could be, um…
+
+[Clay-094-LG02] 17:20:04
+storage of, um…
+
+[Clay-094-LG02] 17:20:06
+a database of…
+
+[Clay-094-LG02] 17:20:09
+to make their sources from various libraries, so that would be one epic.
+
+[Clay-094-LG02] 17:20:13
+And then that could be broken down into different features.
+
+[Clay-094-LG02] 17:20:23
+about each feature could be broken down into user stories.
+
+[Clay-094-LG02] 17:20:27
+The other stories I used to translate user requirements into technical specifications necessary to create the defined user functionality.
+
+[Clay-094-LG02] 17:20:34
+It has a format that you follow.
+
+[Clay-094-LG02] 17:20:38
+As a user or role, so what exactly your user is? Who's a user? In this case, in my ass case, student.
+
+[Clay-094-LG02] 17:20:45
+I want a bowl, so what is my ask for?
+
+[Clay-094-LG02] 17:20:49
+What does she want? So that benefits. So what benefit is she receiving from that? So maybe her goal
+
+[Clay-094-LG02] 17:20:55
+Actually, um, site through our APSM and formatting.
+
+[Clay-094-LG02] 17:21:00
+income assignment, so that she gets higher grades.
+
+[Clay-094-LG02] 17:21:02
+So, you have to link what is the user,
+
+[Clay-094-LG02] 17:21:07
+benefit. We have another example on the slide, as Marketing Specialist.
+
+[Clay-094-LG02] 17:21:11
+on our website, they're integrated with social media platforms so that we can expand our online presence.
+
+[Clay-094-LG02] 17:21:15
+And reach a wider audience for our products and services.
+
+[Clay-094-LG02] 17:21:19
+For names, be specific.
+
+[Clay-094-LG02] 17:21:22
+What are the goals, and what are the benefits?
+
+[Clay-094-LG02] 17:21:25
+Can we create user stories for the project team?
+
+[Clay-094-LG02] 17:21:28
+Because in past projects, I have seen students submitting
+
+[Clay-094-LG02] 17:21:32
+As a project manager.
+
+[Clay-094-LG02] 17:21:34
+in writing the story. Or as a developer writing the story, is the user stories are for the product
+
+[Clay-094-LG02] 17:21:42
+Do you project you, or for the…
+
+[Clay-094-LG02] 17:21:45
+End user.
+
+[Clay-094-LG02] 17:21:46
+That's a very interesting question, so if it was the developer's story…
+
+[Clay-094-LG02] 17:21:51
+We call it user story.
+
+[Clay-094-LG02] 17:21:57
+That's why I asked that question, because I feel like some people might write the user story.
+
+[Clay-094-LG02] 17:22:03
+Yes, and you know, because we are just transitioning,
+
+[Clay-094-LG02] 17:22:06
+Transitioning from waterfall, and many people had…
+
+[Clay-094-LG02] 17:22:09
+For example, risk management assigned to the project manager, or who is responsible, who's accountable
+
+[Clay-094-LG02] 17:22:15
+as project manager, or sometimes in the RTM, what's the source of information? The developer, the project team?
+
+[Clay-094-LG02] 17:22:21
+So we still come from that mindset,
+
+[Clay-094-LG02] 17:22:24
+Hopefully that's the reason that some people
+
+[Clay-094-LG02] 17:22:26
+are struggling with the transition.
+
+[Clay-094-LG02] 17:22:28
+Uh, but remember, the title is self-explanatory, it's User Story, so it's not my story.
+
+[Clay-094-LG02] 17:22:35
+War story, war.
+
+[Clay-094-LG02] 17:22:37
+developer story, although
+
+[Clay-094-LG02] 17:22:40
+Project managers are really underappreciated, and someone needs to write their stories, but this is not about that.
+
+[Clay-094-LG02] 17:22:47
+So there's always user stories, and remember, the users are those personas that we created.
+
+[Clay-094-LG02] 17:22:54
+research that we have done before.
+
+[Clay-094-LG02] 17:22:57
+Interesting question, thank you. Thank you.
+
+[Clay-094-LG02] 17:23:03
+Follow invest.
+
+[Clay-094-LG02] 17:23:04
+Criteria, and should be testable in the end with clear oxytes criteria.
+
+[Clay-094-LG02] 17:23:09
+So, let's talk about an example from a messaging app.
+
+[Clay-094-LG02] 17:23:12
+So if, um…
+
+[Clay-094-LG02] 17:23:14
+I want to be able to send messages to my friends. That's my goal.
+
+[Clay-094-LG02] 17:23:19
+As the… as for him…
+
+[Clay-094-LG02] 17:23:23
+would like to send messages to, uh, my friends so that I can…
+
+[Clay-094-LG02] 17:23:28
+chat to them where I can stay connected to them.
+
+[Clay-094-LG02] 17:23:32
+would be… am I actually able to send messages to them?
+
+[Clay-094-LG02] 17:23:37
+And love with their tripod.
+
+[Clay-094-LG02] 17:23:38
+So, uh, message should be delivered maybe in less than 2 seconds.
+
+[Clay-094-LG02] 17:23:43
+You should get a blue text, or some sort of color
+
+[Clay-094-LG02] 17:23:47
+As we see in social media apps.
+
+[Clay-094-LG02] 17:23:50
+Once message is sent, or there's a
+
+[Clay-094-LG02] 17:23:53
+label, so… acceptance criteria helps you to see if your user story is being met or not.
+
+[Clay-094-LG02] 17:24:07
+What we talked about yet, so…
+
+[Clay-094-LG02] 17:24:08
+I'll…
+
+[Clay-094-LG02] 17:24:11
+Move to the next slide.
+
+[Clay-094-LG02] 17:24:14
+That's not him spurring bachelorance.
+
+[Clay-094-LG02] 17:24:17
+So you would have a few epics, as you can see in examples, so 3 different epics.
+
+[Clay-094-LG02] 17:24:22
+I think get some water to user stories. As a user, I want the system to be easy to use.
+
+[Clay-094-LG02] 17:24:29
+Their priorities, the different priorities that we will talk in next few slides.
+
+[Clay-094-LG02] 17:24:33
+You would have to have, uh, priorities for all your user stories.
+
+[Clay-094-LG02] 17:24:37
+Because, um, there's limited time and resource, so you would…
+
+[Clay-094-LG02] 17:24:41
+love things, ask the highest priority, and to the lowest.
+
+[Clay-094-LG02] 17:24:45
+and provide justification.
+
+[Clay-094-LG02] 17:24:54
+Yes, thank you very much, and, uh, related to your question,
+
+[Clay-094-LG02] 17:24:58
+It was really, uh…
+
+[Clay-094-LG02] 17:25:01
+initial, you know, for example, when I, uh, started…
+
+[Clay-094-LG02] 17:25:05
+We also did this project because…
+
+[Clay-094-LG02] 17:25:08
+Uh, what you…
+
+[Clay-094-LG02] 17:25:10
+wanted to do. Just linked.
+
+[Clay-094-LG02] 17:25:14
+yet to these users' stories, and if you are developing
+
+[Clay-094-LG02] 17:25:18
+technical product, sometimes you have stages and tasks in your backlog
+
+[Clay-094-LG02] 17:25:25
+of the Amber.
+
+[Clay-094-LG02] 17:25:25
+But yeah, that's why it's not for a user, but…
+
+[Clay-094-LG02] 17:25:28
+real-life legal team, legal development.
+
+[Clay-094-LG02] 17:25:30
+And that's why, yeah, they're…
+
+[Clay-094-LG02] 17:25:34
+There will be one or two particular stories that users changed, yeah.
+
+[Clay-094-LG02] 17:25:39
+Now they became devoting.
+
+[Clay-094-LG02] 17:25:45
+Thank you. So, this was just, uh, to add to the question that was asked before.
+
+[Clay-094-LG02] 17:25:50
+So, if you have a product that is going to be used, uh…
+
+[Clay-094-LG02] 17:25:54
+As an intermediary product.
+
+[Clay-094-LG02] 17:25:57
+partially developed products.
+
+[Clay-094-LG02] 17:25:59
+And then another thing is going to utilize it for another purpose.
+
+[Clay-094-LG02] 17:26:04
+Then it could be a bit different. For example, like, my…
+
+[Clay-094-LG02] 17:26:07
+Examples are a little, um, wider, but…
+
+[Clay-094-LG02] 17:26:10
+Imagine that your different teams creating a smartphone.
+
+[Clay-094-LG02] 17:26:14
+One team is responsible to create the touchscreen, another one is creating the CPU, etc.
+
+[Clay-094-LG02] 17:26:19
+So the end user of the CPU is not necessarily the end user,
+
+[Clay-094-LG02] 17:26:23
+So that's the next team that is going to interpret it into the next product.
+
+[Clay-094-LG02] 17:26:27
+But, um, again, we are not expecting a multi-layered project, um…
+
+[Clay-094-LG02] 17:26:33
+hear from you in the assignment. So, in the… for the sake of our assignment,
+
+[Clay-094-LG02] 17:26:37
+Just simplify it a little bit, and always think about the end user.
+
+[Clay-094-LG02] 17:26:41
+That's why we emphasize that it's about a user, and user stories, and those users go back to your personas. All the different elements of
+
+[Clay-094-LG02] 17:26:50
+My microphone is dying today.
+
+[Clay-094-LG02] 17:26:51
+All the different elements of the project come together, so…
+
+[Clay-094-LG02] 17:26:56
+user stories, backlog,
+
+[Clay-094-LG02] 17:26:58
+Deadpigs are all related to those personas that you have identified, and the challenges and pain points they are facing.
+
+[Clay-094-LG02] 17:27:05
+Thank you, everyone, for contributing to this. Thank you. Now, regarding the activity, I don't think we'll have a lot of time to do the activity as an activity, but Holly, tell us about it, what this is supposed to do.
+
+[Clay-094-LG02] 17:27:17
+So maybe we need to go forward.
+
+[Clay-094-LG02] 17:27:22
+We just, uh, brief us about the activity and what's supposed to happen, because we have the solution anyway, and people can
+
+[Clay-094-LG02] 17:27:29
+But, um, just kind of bringing everything we learned together today together.
+
+[Clay-094-LG02] 17:27:34
+So if you see this…
+
+[Clay-094-LG02] 17:27:37
+activity, I think you can all relate to yourself.
+
+[Clay-094-LG02] 17:27:41
+Um, so, although we are talking about Maya here,
+
+[Clay-094-LG02] 17:27:45
+You all don't think
+
+[Clay-094-LG02] 17:27:47
+struggling with, um, your APM formatting.
+
+[Clay-094-LG02] 17:27:50
+When you are submitting your assignment, because we ask for
+
+[Clay-094-LG02] 17:27:53
+Um, if you start a citation and referencing.
+
+[Clay-094-LG02] 17:27:58
+Um, so…
+
+[Clay-094-LG02] 17:27:59
+When we talk about…
+
+[Clay-094-LG02] 17:28:02
+This activity, obviously,
+
+[Clay-094-LG02] 17:28:05
+or any of the students struggling with API formatting.
+
+[Clay-094-LG02] 17:28:07
+And what would be…
+
+[Clay-094-LG02] 17:28:10
+And, uh, user story.
+
+[Clay-094-LG02] 17:28:13
+Think about Maya, think about yourself.
+
+[Clay-094-LG02] 17:28:16
+So, any of you, even from online?
+
+[Clay-094-LG02] 17:28:19
+Can someone tell me you?
+
+[Clay-094-LG02] 17:28:21
+On the story, like, as a…
+
+[Clay-094-LG02] 17:28:24
+Say, postgraduate student.
+
+[Clay-094-LG02] 17:28:27
+I want to what?
+
+[Clay-094-LG02] 17:28:29
+Regarding API formatting, if you want a tool,
+
+[Clay-094-LG02] 17:28:33
+We handle that.
+
+[Clay-094-LG02] 17:28:35
+What would someone want? Can anyone tell us?
+
+[Clay-094-LG02] 17:28:41
+What we really want.
+
+[Clay-094-LG02] 17:28:43
+Because you want me to disappear referencing.
+
+[Clay-094-LG02] 17:28:46
+If there is any tool.
+
+[Clay-094-LG02] 17:28:50
+What do you really want in the tool? What features should it have?
+
+[Clay-094-LG02] 17:29:00
+If there's a tool…
+
+[Sulaiman Al Sheibani] 17:29:08
+I think I might add here, I'm not sure if Carlos is here, but in a previous activity, we do have some
+
+[Sulaiman Al Sheibani] 17:29:16
+in touch to what is… could be the tools doing?
+
+[Sulaiman Al Sheibani] 17:29:19
+So, I'm sure if Carlos…
+
+[Sulaiman Al Sheibani] 17:29:22
+So the thing is that, okay, if…
+
+[Sulaiman Al Sheibani] 17:29:24
+If Maya, as a student, or as a boss, might try… I might translate that into a user story,
+
+[Sulaiman Al Sheibani] 17:29:32
+the tools is, I want a ChatGBT to doing the…
+
+[Sulaiman Al Sheibani] 17:29:36
+the ABA side for me.
+
+[Clay-094-LG02] 17:29:40
+Yeah, so yeah, the net could be, like, if…
+
+[Sulaiman Al Sheibani] 17:29:42
+So, so…
+
+[Clay-094-LG02] 17:29:42
+If I just… yeah.
+
+[Sulaiman Al Sheibani] 17:29:45
+So then, yeah, so… but then, I think to add to that, Holly, is that…
+
+[Sulaiman Al Sheibani] 17:29:50
+Okay, then what is the benefit here? So, um, why?
+
+[Sulaiman Al Sheibani] 17:29:56
+Um, and then… and then, is that solving the issue, it's probably not really, so…
+
+[Sulaiman Al Sheibani] 17:30:02
+And I think it's… it's… it's… the point is here is, as you mentioned,
+
+[Sulaiman Al Sheibani] 17:30:06
+is to come up with a story which containing…
+
+[Sulaiman Al Sheibani] 17:30:09
+they… they… some… the user won't design something,
+
+[Sulaiman Al Sheibani] 17:30:14
+to benefit, so…
+
+[Sulaiman Al Sheibani] 17:30:16
+Which is… it's not just a solution.
+
+[Sulaiman Al Sheibani] 17:30:18
+But we need to understand why as well.
+
+[Clay-094-LG02] 17:30:23
+Yeah, I think I can respond to this, so…
+
+[Clay-094-LG02] 17:30:26
+If I had a ride that uses jury, I'll ride.
+
+[Clay-094-LG02] 17:30:29
+As a student, I will…
+
+[Clay-094-LG02] 17:30:32
+preserve the styling of references.
+
+[Clay-094-LG02] 17:30:36
+So that I don't have to manually edit it.
+
+[Clay-094-LG02] 17:30:41
+Because most of the time,
+
+[Clay-094-LG02] 17:30:44
+make copy and paste from either Google,
+
+[Clay-094-LG02] 17:30:46
+scholar, or…
+
+[Clay-094-LG02] 17:30:48
+my name, or any other software, the styling doesn't prese, especially that hanging in the
+
+[Clay-094-LG02] 17:30:53
+You have to manually do it, unless you are doing overlap.
+
+[Clay-094-LG02] 17:30:57
+Yeah. So then that could be a pain point for me. That's why I want to preserve the styling.
+
+[Clay-094-LG02] 17:31:03
+the benefit would be I don't have to manually edit it.
+
+[Clay-094-LG02] 17:31:06
+And also, like, uh, in some…
+
+[Rumana Ahmed] 17:31:07
+So right back here, um…
+
+[Rumana Ahmed] 17:31:09
+I can add one, like Baggy, I can… I can… I can say that, okay, as a student, I want
+
+[Rumana Ahmed] 17:31:16
+Categorization as a feature.
+
+[Rumana Ahmed] 17:31:18
+So that the tool can differentiate among different, uh, you know, like, journal article, book,
+
+[Rumana Ahmed] 17:31:25
+So that's one feature, because sometimes the students confuse
+
+[Rumana Ahmed] 17:31:29
+Uh, which one is journal article, which one is website, which one is book, and they all have different style in APA.
+
+[Rumana Ahmed] 17:31:37
+So, therefore, categorization as a student, I want
+
+[Rumana Ahmed] 17:31:41
+the categorization feature, so that I can…
+
+[Rumana Ahmed] 17:31:44
+confidently cite different sources.
+
+[Clay-094-LG02] 17:31:50
+So, you open site, website, click on website,
+
+[Clay-094-LG02] 17:31:56
+You're also citing things from, say, different managed documents.
+
+[Clay-094-LG02] 17:31:59
+So you're often confused how to…
+
+[Clay-094-LG02] 17:32:02
+do that. So, you may want, uh…
+
+[Clay-094-LG02] 17:32:06
+This tool to give you precise
+
+[Clay-094-LG02] 17:32:09
+Uh, citation and reference, so that you can
+
+[Clay-094-LG02] 17:32:12
+Save time, so that I can…
+
+[Clay-094-LG02] 17:32:15
+get 5 grades or something like that.
+
+[Clay-094-LG02] 17:32:17
+So, when we think about…
+
+[Clay-094-LG02] 17:32:21
+Use our story. We should develop it in that way, so as a…
+
+[Clay-094-LG02] 17:32:26
+user, so whatever the user nature. See, in your case,
+
+[Clay-094-LG02] 17:32:30
+from the cases you need an assignment.
+
+[Clay-094-LG02] 17:32:31
+You're thinking about the students, you know?
+
+[Clay-094-LG02] 17:32:35
+how it can benefit the students, whether the student, what do you really want?
+
+[Clay-094-LG02] 17:32:38
+So that you can achieve something.
+
+[Clay-094-LG02] 17:32:41
+So that should be the user story.
+
+[Clay-094-LG02] 17:32:46
+And, as we are saying,
+
+[Clay-094-LG02] 17:32:49
+And I just discussed about ethics, and…
+
+[Clay-094-LG02] 17:32:52
+and features, say, because the broader thing.
+
+[Clay-094-LG02] 17:32:55
+is saying, and then we break down that to different features.
+
+[Clay-094-LG02] 17:32:59
+So we wanted different features.
+
+[Clay-094-LG02] 17:33:01
+Maybe there will be a bigger room.
+
+[Clay-094-LG02] 17:33:03
+But then we could have different features,
+
+[Clay-094-LG02] 17:33:05
+based on this user story.
+
+[Clay-094-LG02] 17:33:08
+Because you may need
+
+[Clay-094-LG02] 17:33:10
+Different features, so that you can do…
+
+[Clay-094-LG02] 17:33:13
+certain things. Okay.
+
+[Clay-094-LG02] 17:33:15
+Um, so it obviously, what will this fueling on?
+
+[Clay-094-LG02] 17:33:20
+Like classes, just to see how…
+
+[Clay-094-LG02] 17:33:23
+ring it to your…
+
+[Clay-094-LG02] 17:33:27
+and how you can…
+
+[Clay-094-LG02] 17:33:29
+generate, uh,
+
+[Clay-094-LG02] 17:33:32
+you know, user stories, and…
+
+[Clay-094-LG02] 17:33:34
+Go to your screen, and then see how…
+
+[Clay-094-LG02] 17:33:38
+Okay. Thank you for that. Thanks, everyone. I'm glad that our teachers are more
+
+[Clay-094-LG02] 17:33:43
+active in the activities than our students, but it also shows how excited we are.
+
+[Clay-094-LG02] 17:33:47
+Just a quick reminder for people…
+
+[Clay-094-LG02] 17:33:50
+But, uh, are not still engaging. Remember, next week, we have a demonstration.
+
+[Clay-094-LG02] 17:33:55
+Interesting, but it's all about this stuff, so your epics, user stories, etc.
+
+[Clay-094-LG02] 17:34:00
+Even if it is still not up to perfection, but we still need that you have created a scrum.
+
+[Clay-094-LG02] 17:34:07
+And you're able to demonstrate
+
+[Clay-094-LG02] 17:34:11
+facilitations and the stand-up meetings, and then the following week, we'll be your interviewing
+
+[Clay-094-LG02] 17:34:15
+Which hopefully will have your scrum board more advanced and more complete.
+
+[Clay-094-LG02] 17:34:21
+Okay, so we have about…
+
+[Sulaiman Al Sheibani] 17:34:21
+Senes.
+
+[Sulaiman Al Sheibani] 17:34:23
+So that's just… just one… just one comment.
+
+[Sulaiman Al Sheibani] 17:34:27
+It seemed that the reference
+
+[Sulaiman Al Sheibani] 17:34:30
+topic is really…
+
+[Sulaiman Al Sheibani] 17:34:32
+hots here, and they're online, so many questions.
+
+[Sulaiman Al Sheibani] 17:34:36
+And then, in the online, in terms of why, which reference, how we do use them.
+
+[Sulaiman Al Sheibani] 17:34:42
+why we do use them?
+
+[Sulaiman Al Sheibani] 17:34:44
+So, again, I know we're doing project management,
+
+[Sulaiman Al Sheibani] 17:34:47
+in IT, but just to remind everyone,
+
+[Sulaiman Al Sheibani] 17:34:51
+This is a research.
+
+[Sulaiman Al Sheibani] 17:34:54
+things. As a master's student,
+
+[Sulaiman Al Sheibani] 17:34:57
+And studying here,
+
+[Sulaiman Al Sheibani] 17:34:59
+You need to… having these sort of skills as a part of your study, regardless of which unit,
+
+[Sulaiman Al Sheibani] 17:35:07
+Um, it's a… it's a part of your…
+
+[Sulaiman Al Sheibani] 17:35:10
+re… a master study here at Monash.
+
+[Clay-094-LG02] 17:35:15
+Exactly, and uh… please use all the resources that's available to you, library resources, workshops,
+
+[Sulaiman Al Sheibani] 17:35:16
+Thanks, Seth.
+
+[Clay-094-LG02] 17:35:21
+There's a lot of tools and resources available to Monash students. Some of them I don't even know the name of.
+
+[Clay-094-LG02] 17:35:28
+You should have access to that.
+
+[Clay-094-LG02] 17:35:29
+So please make sure that you do. At the same time,
+
+[Clay-094-LG02] 17:35:32
+The reason that we are emphasizing on the
+
+[Clay-094-LG02] 17:35:35
+The references that I have.
+
+[Clay-094-LG02] 17:35:37
+I evaluated many project proposals. When we see a project proposal, if you can basically cite, oh, like,
+
+[Clay-094-LG02] 17:35:45
+Good references, and it actually.
+
+[Clay-094-LG02] 17:35:49
+proposal. Otherwise, we… we won't
+
+[Clay-094-LG02] 17:35:51
+where this information comes from.
+
+[Clay-094-LG02] 17:35:52
+We try to bring you that practice, so when you move
+
+[Clay-094-LG02] 17:35:57
+to the industry. You know how to write a proper proposal, how to add
+
+[Clay-094-LG02] 17:36:02
+weight, rather than just writing few words, or like,
+
+[Clay-094-LG02] 17:36:06
+So, being verbals, rather than being verbals, you know how to actually
+
+[Clay-094-LG02] 17:36:10
+add weight to your proposal. That's why we keep emphasizing on references.
+
+[Clay-094-LG02] 17:36:15
+Thank you.
+
+[Clay-094-LG02] 17:36:17
+6, 7 minutes packing, what are we going to do?
+
+[Clay-094-LG02] 17:36:22
+Okay.
+
+[Clay-094-LG02] 17:36:25
+Um, before I put all the challenge of, I remember
+
+[Clay-094-LG02] 17:36:29
+that this slice from NON are really self-explanatory, so you don't…
+
+[Clay-094-LG02] 17:36:34
+with us to walk you through it.
+
+[Clay-094-LG02] 17:36:36
+There's samples, there's examples, and there's applied activity.
+
+[Clay-094-LG02] 17:36:39
+In case you didn't notice, we have labor activity this week, which is practicing agile execution. Not only is fun,
+
+[Clay-094-LG02] 17:36:46
+Let's also practice. So you'll get there.
+
+[Clay-094-LG02] 17:36:49
+But, in terms of content…
+
+[Clay-094-LG02] 17:36:52
+We have some… a little more about planning. Again, all of that is related to your assignment.
+
+[Clay-094-LG02] 17:36:58
+But, um, the parts that we can't cover today, we will try to cover next week.
+
+[Clay-094-LG02] 17:37:04
+This has been fairly straightforward and simple. You can read it in your own time.
+
+[Clay-094-LG02] 17:37:08
+Thank you so much. So, in the next 5 minutes, um, when I cover as much as possible as someone else said.
+
+[Clay-094-LG02] 17:37:17
+You, uh, have to estimate the user stories once you create them.
+
+[Clay-094-LG02] 17:37:21
+Estimation in the sense that
+
+[Clay-094-LG02] 17:37:24
+how complex they are, how much time,
+
+[Clay-094-LG02] 17:37:26
+Would it be required, or effort?
+
+[Clay-094-LG02] 17:37:28
+To finish a user story.
+
+[Clay-094-LG02] 17:37:32
+that you have to, uh…
+
+[Clay-094-LG02] 17:37:34
+that, you have to plan each sprint.
+
+[Clay-094-LG02] 17:37:38
+There are a few methods that we use to…
+
+[Clay-094-LG02] 17:37:40
+Estimated who the story is. One could be relative story point estimation,
+
+[Clay-094-LG02] 17:37:45
+One is Fibonacci sequence.
+
+[Clay-094-LG02] 17:37:47
+While t-shirt sizing, this is a pretty easy one, something that's, um…
+
+[Clay-094-LG02] 17:37:51
+a small feature to implement or develop.
+
+[Clay-094-LG02] 17:37:54
+could be extra small, and something that is…
+
+[Clay-094-LG02] 17:37:57
+very highly technical or complex, could be extra large.
+
+[Clay-094-LG02] 17:38:00
+And then the humeric sequence as well.
+
+[Clay-094-LG02] 17:38:07
+So, um, you can read through this in your own time.
+
+[Clay-094-LG02] 17:38:12
+Planning vocal, as I mentioned there, so planning for is where…
+
+[Clay-094-LG02] 17:38:16
+You, uh, do this in your team.
+
+[Clay-094-LG02] 17:38:20
+would make estimates that playing numbered cars face down, so each team, let's say a group of 10,
+
+[Clay-094-LG02] 17:38:26
+puts it together, and uh… would estimate how difficult or complex the task is.
+
+[Clay-094-LG02] 17:38:31
+If somebody says it's 7, and somebody says 2,
+
+[Clay-094-LG02] 17:38:35
+You will keep discussing why you think it's 7 or why it's 2.
+
+[Clay-094-LG02] 17:38:39
+until you come to a common consensus.
+
+[Clay-094-LG02] 17:38:43
+And violation matters, it matters because…
+
+[Clay-094-LG02] 17:38:47
+It helps you to plan your sprints, helps balance scope versus capacity,
+
+[Clay-094-LG02] 17:38:54
+And here are some examples for you.
+
+[Clay-094-LG02] 17:38:57
+Uh, maybe just add a little bit that, um, there is a variety of methods, and it's okay to use a combination.
+
+[Clay-094-LG02] 17:39:05
+or that, uh, in for the assignment, it should be clear for us which methods you have used, or which combination you have used, and what was the reason.
+
+[Clay-094-LG02] 17:39:13
+Now, a lot of these are different from, uh, for example, the waterfall models that was bottom-up or top-bottom approach, because
+
+[Clay-094-LG02] 17:39:21
+Dementos is different for me.
+
+[Clay-094-LG02] 17:39:24
+planning differently.
+
+[Clay-094-LG02] 17:39:26
+back to the capacity of your team as well, right? It's not the same estimation for every team.
+
+[Clay-094-LG02] 17:39:32
+How many resources do you have, how many people are there? What kind of skill sets, or how much experience, and different
+
+[Clay-094-LG02] 17:39:39
+install. So it's a bit different to what you typically do in, um,
+
+[Clay-094-LG02] 17:39:44
+waterfall models that,
+
+[Clay-094-LG02] 17:39:46
+This task requires, like,
+
+[Clay-094-LG02] 17:39:49
+10… pounds.
+
+[Clay-094-LG02] 17:39:50
+Man hour, or whatever, 4 man-hour you are having.
+
+[Clay-094-LG02] 17:39:53
+So, the measures and scales are a bit different here.
+
+[Clay-094-LG02] 17:39:57
+So keep that in mind. It is fairly straightforward. It has its own methods, but…
+
+[Clay-094-LG02] 17:40:02
+It's not exactly the same, so we need to have a shift of mindset here.
+
+[Clay-094-LG02] 17:40:07
+Thank you so much. And once you have provided some estimation,
+
+[Clay-094-LG02] 17:40:11
+You have to prioritize your stories on…
+
+[Clay-094-LG02] 17:40:15
+the basis of what actually your client requires, and what is the high, um…
+
+[Clay-094-LG02] 17:40:22
+They have highly, high relevance for your product to develop.
+
+[Clay-094-LG02] 17:40:26
+So, that fuel prioritization methods
+
+[Clay-094-LG02] 17:40:30
+Moscow kennel. Let's go to Moscow 1.
+
+[Clay-094-LG02] 17:40:34
+One, it must have, so this is absolutely must.
+
+[Clay-094-LG02] 17:40:38
+Y'all user stories should be developed. Without this, your products would not work at all.
+
+[Clay-094-LG02] 17:40:43
+So this is the absolute feature you should have. For example,
+
+[Clay-094-LG02] 17:40:46
+In the messaging app, you should be able to send text.
+
+[Clay-094-LG02] 17:40:50
+So that is absolutely must. Then should could be, because these are surely should be developed, if possible.
+
+[Clay-094-LG02] 17:40:56
+So shit could be, uh, in a messaging app example that, okay, you are also able
+
+[Clay-094-LG02] 17:41:01
+and immortals or files.
+
+[Clay-094-LG02] 17:41:04
+While listening. Good, could be, um, the balance, but it's not essential for you as a business teams.
+
+[Clay-094-LG02] 17:41:10
+A lot of mixing apps have calling features now, which was not there before.
+
+[Clay-094-LG02] 17:41:14
+It's something that has been added after…
+
+[Clay-094-LG02] 17:41:17
+a lot of iterations.
+
+[Clay-094-LG02] 17:41:20
+It's something that you would not include.
+
+[Clay-094-LG02] 17:41:22
+In the medium term, that could be useful in a later-on version.
+
+[Clay-094-LG02] 17:41:29
+technicano, but I'll skip down, because you take that in your own time.
+
+[Clay-094-LG02] 17:41:36
+So, yeah. Um, because we saw the password, I never
+
+[Clay-094-LG02] 17:41:42
+One is excited that we are not going to take you too much of your time.
+
+[Clay-094-LG02] 17:41:46
+But both Kano and Moscow are valid methods.
+
+[Clay-094-LG02] 17:41:49
+Depending on which makes more sense for you, right? Most of them have different priorities. This one has changed.
+
+[Clay-094-LG02] 17:41:55
+One school has 4. The ones that has to be there, the ones that create value,
+
+[Clay-094-LG02] 17:42:00
+Depending on how many they are.
+
+[Clay-094-LG02] 17:42:03
+Those are the authority different way of looking at the
+
+[Clay-094-LG02] 17:42:08
+Even though they spine, and whichever method you're picking, you should stay consistent or loyal to it across your plan.
+
+[Clay-094-LG02] 17:42:15
+Thank you, and good luck with your quiz.
+
+[Clay-094-LG02] 17:42:17
+Thank you. And your quiz password, if you haven't seen
+

@@ -1,0 +1,386 @@
+SPEAKER 0
+Please enter the meeting passcode followed by the pound sign. Please enter the meeting passcode followed by the pound sign. You are in the meeting now.
+
+SPEAKER 1
+Hello Taste, can you hear us? OK, perfect.
+
+SPEAKER 2
+Yes, yes, yes, perfect.
+
+SPEAKER 3
+Yeah. All right. Um, thanks for your patience. We're just troubleshooting the Zoom and the, uh, in-class coordination. So, I feel a little scary because I haven't stand on this platform in this role. So I'm actually replacing Sanass today, but I'm very confident, uh, in that sense that I have to, uh, a few colleagues who have been in the agile environment. They have already worked like Sulaiman online. There's Fare Bagia, and a few people who. are already familiar with the agile execution or agile, uh, practises in the industry. So for myself, I am actually learning just like you, uh, how agile operates. And I think this unit is one of the best place where we are actually running through a lot of agile practises. So without further ado, let's dig into what we have today. Um, I can remember in one of the weeks when we started, I think a couple of weeks ago, when we started the agile, um, Section of the unit, uh, there was a little bit of debate. I, I would say it's a very pos positive debate where we were trying to understand iterations and, um, um, iteration and also, um, what was that? Incremental, these two concepts, right? So, um, today's session, as you can see, it says agile execution, but again, part two, what does that mean? So that means we are actually in this unit, we are trying to go through this incremental improvement of your learning of agile concepts, but at the same time, there is the, um, incremental as well as item. So you will see that the content that we have, um, have some reputation of what we have been doing in the last couple of weeks, especially last week, but at the same time, we are building, uh, a little bit more on that so that we not only know about agile planning, but we move on to execution and also we'll be talking about monitoring, um, and controlling and closure. OK. Um, Moving on, before we start with the Main content. Just a reminder that this week is the demo week, assignment to demo, uh, some of the, uh, students or they have already done through one of the sessions, their demo and I have, uh, got very positive feedback that the students are performing really well in that. And that's, that's really nice to hear that by the end of the Unit, you are actually growing, you are getting better and not only because what you are learning from this unit, but also because your prior experience or some people probably have the experience of working in the industry in a very agile, um, environment. Therefore, they're doing well. But just, uh, a reminder that it carries 10% of the assignment too, uh, and what you have to do, you have to display a scrum board, and it's a stand-up meeting demo that you will be going through. All right. Now As I was mentioning earlier that there will be some iterations. We already talked about, uh, spring planning earlier, but again, we are trying to connect the dots that how planning, execution, monitoring and controlling and closing the very, uh, you know, core concepts of project management phases are. also a reality in agile practises, right? Therefore, we're trying to see, uh, we'll be seeing actually in these slides, you'll see that some of the slides are based on the planning, how the planning works in agile, some are based on execution, some are monitoring, controlling, and closing, closing. So what is the sprint planning? I think by now you already have some basic ideas. Can I get some keywords from students who are sitting over here or maybe from, from online? What involves like some tasks or you can just say some keywords that's there as part of the agile, uh, sorry, spring planning.
+
+SPEAKER 4
+Thank you so much. Um, well, there's a few things, right? So first of all, we have a product backlog we need to prioritise items on it, decide what goes into the sprint backlog for that particular sprint that involves, of course, allocating user stories to specific sprints. So that's one of the things that you do, uh, sprint planning. You're also allocating resources and stuff, uh, before each sprint starts.
+
+SPEAKER 3
+So thank you. So we got a few keywords like product backlog, sprint backlog, uh, uh, allocation of resources, uh, any other keywords? I'm looking for a very important one. Not that your one is not important, but Uh, probably much more important than What we have just had.
+
+SPEAKER 5
+So, um. You begin with defining the Sprint goals and then you choose the backlog items from the product backlog into your Sprint backlog based on your goal and your capability, then you'll assign the uh workload and also try to break down task if you find out that some user stories are very complex, and finally you'll try to uh overview it again to see if your, if your team is overcommitting or not.
+
+SPEAKER 3
+OK, I'm not surprised, uh, you, you said the answer because I was expecting the answer from you. Uh, that's good, but, um, just, uh, hold on there, Maria. Why, why is the spring goal so important? Why is Sprint setting up the sprint goal is important?
+
+SPEAKER 5
+Uh, because you want to like have a defined scope, kind of like the big project scope we have in Waterfall, but, uh, a more narrow one on vertical slice that you want to be clear what you are committing to deliver for the customer and what value and what future they can expect.
+
+SPEAKER 3
+OK, all right, thank you. All right, very nice points. Some of the nice points came. Uh, there is also a few other things that's there. I'm just, uh, conscious of the time and I'm just going over those like effort estimation is there. Uh, you have talked about prioritisation. prioritisation is there. There is also the dependencies and you have to think of all. Of those concepts, but it's within the time frame, right? And when we're talking about time frame, within a sprint, uh, it says 2 weeks can adjust with justification. So can someone tell me that, uh, is it 2 weeks, every sprint is confined within 2 weeks, or can we have more, or what, what, what's the have to be It doesn't have to be, can be more than 67 weeks. OK, OK, but can be less than that.
+
+SPEAKER 4
+Less than 2 weeks would be difficult to justify, but I'm not sure.
+
+SPEAKER 3
+OK. And when you say that less than 2 weeks will be difficult to justify, does that mean if you make it 2 weeks or 4 weeks, you do not need any justification? No, it depends on what user stories are allocated to
+
+SPEAKER 4
+that sprint, right, basically.
+
+SPEAKER 3
+Excellent. That's what I wanted to hear. That doesn't really matter. It's 2 weeks or 4 weeks. We have to see what's in our basket, and depending on that, we, uh, we decide, uh, what should be, but usually a sprint is within 4 weeks. That's the, um, uh, typical one. All right. So, um, um, I will not go over all of them separately, but you'll see that in the slides, we have some of those concepts again repeated because they are important and because they are part of our, um, spring planning, but just focusing on within your assignment, you are also required to do all of these activities or planning tasks that's necessary. Uh, for example, you have to prioritise from your product backlog when you are setting up them or bringing them up in your sprint. So you have to prioritise and Moscow or Cano are the justification that you can use. Um, then we also have to estimate each. Story using story points or t-shirt sizing. We actually, uh, last week we talked about Fibonacci, we talked about, um, t-shirt sizing, then poker pointing, those type of, um, ways, how you can determine the story points for each story. Uh, then also, uh, you have to allocate stories across for Springs. Um, I'm just going through the nutshell of what's there in your assignment to specification. So, you, you yourself actually need to check, cross-check, right? Some of those, um, information that's there could be updated or not updated. It's totally your responsibility. You go back to assignment specification, check what are the requirements for the planning, and then you write up, uh, based on that. Then you also have to define a sprint goal for each sprint as, um, uh, the response already came out from, uh, one of our students that, yes, the sprint goal is very important because when you are actually going to that planning, if you do not have a sprint, clear sprint goal, you do not know what are the eggs you're putting in that basket of that sprint. Uh, you do not know how much effort you need to calculate. You do not know, uh, what will be the definition. of done, you do not know how actually, what will be the acceptance criteria. So end of the day, it can be messy. So, therefore, everyone being on the same page that that's the goal we want to achieve through this sprint will make the entire process or entire, uh, activities within that sprint much more organised, and, uh, there will be, um, end result that you can actually then hand over to client that this is the, um, iteration we are giving of a particular feature. Uh, limit each sprint to realistic effort. Effort calculation is also part of that, and we'll talk about that, uh, in a minute. Justify sprint content based on team capacity and backlog priorities. So, um, sprint content, so whatever you are bringing from the product backlog to a particular sprint, you also have to have the justification and some ways to. is the capacity and also the priorities, right? So when you have the priorities, and that's exactly what we, uh, want to see when you have your stand-up meeting that you are able to talk about why actually you have said some item or some user story is a must-have, but some are, should have. So, and how you are organising them or what. kind of, uh, capacity you are measuring against that. So you should be able to talk about that if that question is asked. Though this is not the, actually within that stand stand-up meeting among the team members, you are not talking about that, but if any product owner, which will be your TAs, um, you know, um, they, they ask you those questions, you should be able to justify that, right? All right, moving on. The next two important concepts are definition of ready and definition of done. That's also something you need to, um, write in your assignment, and not only because you have to write your assignment, but, um, as we are learning about agile, so these are, uh, two important concepts that we need to understand. Now, what's the difference? They look pretty similar, but, um, As the ward says one is ready, another one is done, right? So it means they're time-bound and time-bound in a sense that one is before work and one is after work. Now, what, when we are saying before work, what kind of work we are thinking of that before you start the sprint. So you know, a few of the things are already pretty clear, and therefore everyone can start, right? So you have a clear description of what the user stories are. You know your user story clearly. You know what are their acceptance criteria, you know the dependencies or what are the tasks, you know, the capacity that's there, you know the story points, you also know that everyone in the team are on the same page. And therefore, um, you know that This is the time when we can start working, um, on the particular screen. So the sole purpose of having the definition of ready or this definition, um, clear, clarified at the beginning is to getting the team ready or prepared, and also it actually avoids any kind of delay or confusion that might arise down the way. But definition of done, it's more of when you are ready to deliver. Or, um, kind of going to the sprint review, right? And end of the sprint, you do the, uh, sprint review where you bring the product owner, you bring the client, uh, representative, and you actually demonstrate that this is how, um, we can say that whatever was within that sprint is over. So you, uh, you, you are sure that some of the things or, uh, tick box has already been ticked, and therefore, you can say that it's done. And this can happen in actually, um, in different levels. I'll go about that in, in, in a minute, but some of the examples of definition of done can be when you say some code has been completed, reviewed, uh, testing has been done, bugs has been clarified, and also the product owner has, um, approved everything that has been happened. Uh, and more definition of done is an assurance of quality because when everything has been checked, all the checklist has been ticked, then you know that your delivery is not in an incomplete status anymore. Um, as I was mentioning that it can happen in different levels. So user story, um, level, you can say that, when can you say that user story reaches a definition of dance stage? Some of the examples are given here. You can also say the sprint is in a definition of dance, uh, condition and. These are some of the examples when you can say that release def uh definition of done that's also something you can mention through some of these examples that's given here. So when in your assignment you will be writing up, uh, make sure that you have an understanding of what the definition of done looks and then you not only, uh, take insight from these slides or some resources, but you specify it. To the need of your particular project because pretty much when I say code is completed or code completed, it's the same for any kind of programme, right? Any kind of software, you can say that, but that might not be the example, but one of the examples are very specific to your project. Therefore, you say this is the definition of done for, um, our project, and that's how you can make it more specific rather than making a general or vague. The next thing is, uh, MVP or minimum viable product. We talked about this one earlier as well, that, uh, in Agile manifesto, one of the manifesto is working software over, um, documentation, a lot of documentation. So minimum viable product is that sort of thing that when your target Is not to give a very fine product, um, end of the, you know, the total project life cycle, rather incrementally you develop. So one example, I, I don't know, I talk about iPhone all the time. Uh, if I say something wrong, they might sue me because I take, uh, these examples again and again. Um, so I was thinking of what could be an example of MVP, uh, in the software context. So one example could be the, Um, you know, the software updates that we get in smartphones. So you can think of that, that, uh, the phone itself doesn't really matter you upgrade each year with, uh, Apple launching new, uh, versions of their phone, but regardless, you change it or not, you are pushed some updates, right? Uh, they push some update notification. It's up to you, you want to take it or not. So, Uh, that's a feature or that's an incremental development of that software that they keep on doing of a software that they have probably started as a minimum viable product, and over the years, they keep on, um, You know, um, troubleshooting different things or maybe making the privacy more stronger or, um, fixing bugs, those sort of ways. So in an incremental way they are actually, uh, producing different iterations of the same IOS or, uh, the application that they have. Soleiman is nodding his head and that's giving me confidence that Soleiman, I'm not wrong. Do you wanna add something, Soleiman?
+
+SPEAKER 6
+No, um, no, all, all good, all good, Romeo.
+
+SPEAKER 3
+OK, thank you. All right, um, can I, can I have a quick,
+
+SPEAKER 7
+um, so most of the time people, uh, get confused over the prototype and MVP. So they are two different things. Prototype is more like a working feature. It can be just a feature we go to our client and get feedback on. MVP is something that market ready, so it's basically when, when people develop an MVP it can be coming from multiple epics. So every time we go to the client, it depends on the project again. The client have a sense of like what does this gonna look like when we go into the market. So we incrementally improve it, but it's coming from multiple epics, so like almost all the features are parallelly developed. Um, so I just want to make the difference between MVP and prototype. Most sometimes people go and say show a prototype and say it's a, it's a MVP, which is not. So MVP is really market ready, uh, near to market ready product.
+
+SPEAKER 3
+Yes, thank you, thank you, Bergia. I think 11 more point you can also add to that is the timing. So prototype is more of the beginning of when you start developing it, right? So it's more of a, uh, when we say, uh, in Waterfall, the design approved. So it's more like that sort of phase when you have a prototype, your client says, OK, we are happy with that, or not happy, not very clear of what's, what's going on. But MVP is a more, uh, finished product, but not finished to the, uh, full, fullest because we still have more iterations to go through it and incrementally we'll keep on improving it. Um, that iPhone example, I was also thinking that when, um, at the beginning when people were not very used to those, um, kind of push updates, we have heard from people, even I have seen it in my family, people used to say, OK, if you, if you take this update, it will actually make your phone slow. So people were kind of suspicious of these updates that it's, it's probably a trick by iPhone. Uh, or the phones, whoever is sending it, that, uh, if you take it, it will make the phone slow, the battery life will go down, and therefore you will have to, you are forced to buy another phone, right? But gradually we are started understanding that if you are taking those iterations, it's actually making the, um, uh, system or the application better and stronger. All right. Um, moving on. Now, a sprint allocation and release phase, uh, in the planning, we are thinking of sprint allocation, but we also have to think about the release phase because there is the release phase of, uh, not on, At the end of each sprint when we are think, uh, thinking that some user stories are finished, but at the same time you have to target a release phase when some sort of, uh, minimum viable product is actually given to the client. But some of the activities, uh, or we can say task that's involved within that is review sprint goal, and we have already. We talked about that, then selected stories from backlog. That's when you bring product, uh, backlog items to sprint, a specific sprint, then you estimate the effort, break stories into tasks from sprint capacity. So these are few, few of the things that you do within the sprint allocation, but we'll also talk about release planning, uh, a few minutes later. Now spring planning meeting agenda, I think we have been talking about this one, and you also have kind of understanding by now that what's there within the spring planning meeting, but, um, let's try to answer some questions. I have some questions maybe through those questions we try to understand, um, do we actually. Understand this kind of meeting or not. Um, so the first thing, which is saying review of product backlog, product owner pre presents high priority items. So, obviously, this is a meeting run by product owner, but who thinks that, um, everyone in the team has to be there in that meeting? Or what is the importance of everyone being in the meeting. And when we are saying everyone, who are they, everyone? Anyone?
+
+SPEAKER 7
+Do we have anyone from online?
+
+SPEAKER 6
+I can see some answer here. They say the team development, the development team.
+
+SPEAKER 3
+Yes, thank you. Who else?
+
+SPEAKER 6
+That's part of the answer. The second part, customer or the client.
+
+SPEAKER 3
+OK, I'm, I'm, I'm not sure about the second one.
+
+SPEAKER 2
+Um, so, do you want to further explain what you wrote, or you can write here if you want.
+
+SPEAKER 3
+Anyone from the classroom? So we've got product owner, we got, uh, the development team, who's missing. Scrum master, obviously, right? OK, uh, thank you. I think we got the answer, but not the client, um, because can someone tell why not the client? Because like the client communicates with the project owner and
+
+SPEAKER 5
+the project product owner and the product owner already knows those requirements. So like if you have the client there, it's basically redundant and also the client may not even understand what they're talking about.
+
+SPEAKER 3
+OK, thank you. Thank you, Sage, very comprehensive. So product owner is already there as client representative. Hence we do not need that. So the triangle we can think of is the development team. You have the scrum master. You have the product owner. Just hold on to this question because I will come back to another question where I will ask about who are the team members again. Uh, now, sprint goal, we talked about that one, selection of sprint backlog. Who does that? Who does that and why? Maybe, uh, yeah, so, well, the product owner is already
+
+SPEAKER 4
+assigned priorities to these tasks on the product backlog, right? So then it's the scrum master together with the team that's going to select, uh, tasks from the product backlog into the sprint backlog, and it's a no-brainer question.
+
+SPEAKER 3
+Sorry for asking this question because we are already in the sprint planning meeting and we say. Who are the people there, there, right? But it's, it's more to solidify on that, uh, understanding that yes, this backlog item selection is not individual task. Product owner has already prioritised, prioritised from the perspective of the client, but if the team doesn't commit that this is the capacity. We have or scrum master do not know how to or how much load can be taken or how the backlog can be, uh, uh, sorry, uh, the blockade and other things he, he or she can handle, then it's gonna be challenging. Therefore, presence of everyone asking question, clarifying doubts, this is very important, right? All right. Next one is task breakdown. That's something optional. Um, now, sometimes, uh, team breaks down selected items into smaller actionable task, assigning tasks to team members based on the skills and availability. So it depends on if the user story sometimes. The user story can have multiple prongs and therefore breaking it down into task means more manageable, more understanding, uh, clarified understanding of what are the requirements, what are the resources needed. So that can be also part of that spring planning meeting. And the final thing is estimation. So team estimates the effort required for each task using techniques like story points and time, uh, or time-based estimates, facilitates capacity planning and ensures, OK, lots of sentences and words. Now, again, my question here is story points. When we are talking about story points, We are measuring capacity, right? So what, what's the story point actually? Is it, is it how many hours someone can do the work, particular work? What's story point? This slide can be helpful, so I just keep this one open at the same time.
+
+SPEAKER 5
+And it's basically a perceived difficulty compared to all the other tasks and, uh, based on like an internal scale that your team agrees on.
+
+SPEAKER 3
+OK, thank you. So you say that internal team has a baseline right of understanding what is complex and what is not complex, so.
+
+SPEAKER 5
+Like based on your team's capability, like what each member is good at or not, uh, based on like your past experience, like the analogous analoglogous method, and also like for example, based on how much time they are available per sprint.
+
+SPEAKER 3
+Yes, thank you very much. So when we're thinking of a development team, development team can be a combination of people coming from different background with different experience level, as you can see here, all the TAs we are, we learn from each other. Right? And, but we vary in our capacity of processing and completing some tasks. Therefore, that capacity, when we're assigning a story points, it's more of understanding the effort we can put in each of the members that's part of a team, then we understand the complexity of the task itself, and we also try to consider the risks, the unknowns, because down the way, we might have some uncertainties coming. So combining all of that, the team can have a baseline that this mean a small task or this mean a simple task. This is a complex task. This is a medium complexity of the task, and that's how we assign the story points. Now, my question is, uh, when you calculate the story points, will you actually say the hours, like 2 story points can be 10 hours?
+
+SPEAKER 7
+Can I answer that? Yes, so it depends on the organisation. Basically, if you go out there, different organisations have different practises. For example, uh, one organisation that I know, they, they consider one story point is as one day. So if it is a 3 story point, that means like 3 days' worth of work. So it can differ from organisation to organisation.
+
+SPEAKER 3
+There you go. So what we learn in theory might differ in practise. And in the assignment also for your assignment purpose, we also say that, OK, you can probably say hours just to make it clear, but you should have the clarification or justification that why you are saying that these two points is 10 hours. Does it mean that it's actually quite simple to handle? That's why 10 hours will be enough, kind of 1 day plus a few hours plus 1 day, uh, because 8 hours is a. Work day, so 10 hours, if it's 10 hours or say it's 8 hours, so does it mean it's very simple and it can be done within 1 day? So you have to have that kind of logic and also the selection of, uh, those estimations, right? So we have, uh, talked about some, uh, in the last, um, workshop. So just make sure that when you are writing up about those story points allocation, you have those logic and you also are able to justify. OK. The next one, it's an example of how to measure team capacity. And as you can see over here, uh, the table says that team members, so there are, uh, 3 team members there, available days, some are available for the, if 10 days is a sprint, 2 weeks of sprint, then someone is, uh, available from the beginning to the end, while the second member is actually not available for the entire, um, 2 weeks. And therefore, You can see when we're trying to assign the hours, because we are calculating the 6 hours a day work. And if it's 6 hours, uh, the, uh, 22 of the members are present, uh, all the way through and therefore, they are able to carry the highest part, uh, load of, or the capacity to, um, story point capacity, which is 3 to 4, and a total of that is 8 to 11 story points. That's the capacity of the team, right? Uh, but again, um, you have to think about, based on what we are actually saying, capacity, because this is not a very comprehensive explanation, I would say. It's just a brief, um, um, overview of the team capacity, but the capacity, the 3 students. A student 123, the 3 students, they have some similarities in the availability, but they might not be similar in their, um, experience or in their capacity to do work within the team. So that's also something you need to consider. Now, release planning, um, as I was saying earlier, that not only the planning, the sprint, but release planning is also something you need to think of. Uh, and release planning provides a high-level summary timeline. So it's not only just the sprint, that 2 to 4 weeks sprint and a few sprint, but you need to know that, OK, after 23 sprints, probably you are releasing something that is regarded as a minimum 5. Products. So you should be able to plan that one ahead because that's not only makes or steer your team properly working through each sprint efficiently, uh, within the allocated time and everything resources that's there, but also, you know that, um, somewhere you have to finish and you need to move on to the, um, another part of the, um, in, in the project or, um, a second feature that you will be working on. Now, this is an example, uh, you have earlier developed WBS. So when we look at the WBS which is done in an, uh, like agile approach, then you see there are a few sprint, and one of the sprints examples given here, each sprint itself has a planning, execution, monitoring. Uh, controlling and closing. And that's what we are also talking about in this slide content that we go through planning. Next, I think there is, uh, uh, activity and after that, we'll come back to execution, monitoring, and closing content. This is an example of a scenario and how the Epic and story point, uh, like user stories can be divided or what are the relationship between the Epic and user story. So the scenario is team has 1 month to deliver a shopping app. Product owner defines two EI, uh, Epic, that is product search and shopping cart. So if product search becomes the overarching, uh, feature that you need to give, then two of the Story, uh, user stories can be search bar with philtres, product detail page, and same with the shopping cart, if you can think multiple, but this is just a brief example. Two of the user stories under shopping cart can be add item to cart and check, uh, check out with payment. And when you do the story, uh, sorry, print allocation, you can see that the goal of the first one, which is enable browsing, and the second one, enable purchasing. The dependencies are very clear over here, right? Because unless you browse, you won't be able to purchase. So therefore, the first one going in the fastest sprint and the second one going in the 2nd sprint is more logical. And therefore, when you are doing the Moscow prioritisation or priority selection for the Epic and the user stories, you should be able to justify clearly that this is why. This set of epic or user story goes first, then the next one, right? So it should be very obvious. So, moving on, there's an activity, and Fare will be helping with that. Thanks, Fareen.
+
+SPEAKER 1
+Thank you, Romana. So this is activity one, sprint allocation. We have been using, um, this case for a couple of weeks. So now what sprint one allocation will focus on is APA formatting app. And the scenario is your team has 2 months to deliver an APA formatting app. The owner has defined two epics, APA formatting mastery that helps students correctly apply APF formatting and automated citation management that automates citation creation for accuracy and efficiency. And you have, uh, for you the stories in total given. Now, next slide, uh, Romana, can you go to the next slide, please? What activity is you have to review epics and stories, prioritise them using Moscow prioritisation. Everyone remembers what Moscow was? Yeah, yeah. Can you tell me what? Yeah, must, should, could, and won't. That's good. Thank you. Then allocate stories into 3 sprints. Write a sprint goal for each of the sprint. Check allocation against team capacity. So we talked about team capacity. Allocate how many user stories could be completed in one sprint, and then for the other two sprints, assume 20 story points in total. And be ready to justify prioritisation, dependencies and trade-offs, and we expect you to have a table with the, the following output. Uh, 10 minutes. Romana, what do you think, um. Should we open it for 8 minutes, 78 minutes, and then leave some time for discussion. Thank you. And um should we have a breakout rooms? Yeah, OK, 8 minutes then, right? 8 minutes, yes. OK. Thank you.
+
+SPEAKER 2
+Yeah, now we are in the main room. Yes. Um, possibly.
+
+SPEAKER 6
+We're not quite sure if we can. A the main room or it's starting here.
+
+SPEAKER 2
+They're giving more time to in-person students. Sulaiman, it's kind of a discrimination. They are, they gave 8 minutes to online students, online students kind of wrapping up their discussion, and now they're giving more time to in person. It's just like Parkin is doing that so that her students can get like, you know, more bonus points from the class.
+
+SPEAKER 6
+Yeah, I think we should claim for more complaining the
+
+SPEAKER 2
+discussion will be on for 20 minutes.
+
+SPEAKER 6
+I think in in room 3 it was very interesting. I have one student from In campus and an online students, so that was very interesting discussion to have and Suleiman, we are here you in the main room, but
+
+SPEAKER 2
+you don't hear us, yeah, OK, OK, good.
+
+SPEAKER 6
+It's, it's, it's a good time, Suleiman, to, you know,
+
+SPEAKER 2
+like whatever we had have in our mind, uh, against them to talk here because they can't see anything of you. We're not going to listen to music. It's gonna be fantastic too. OK, interesting.
+
+SPEAKER 1
+Suleiman, can you hear us? No, no, they cannot.
+
+SPEAKER 3
+That's why they're gossiping, OK.
+
+SPEAKER 2
+Now we have 2 Monika from two different angles. This is what we needed for this class. One Monika with Mdi Khalid Hossain tag. Another Monika with Khalid Hossain, but from a different camera angle. Wonderful.
+
+SPEAKER 7
+Mm. Mm.
+
+SPEAKER 6
+Is Fahid still there?
+
+SPEAKER 1
+Yes.
+
+SPEAKER 2
+Yes, uh, foreign replies, yes, but you can't hear her, so I'm like a, you know, intermediate tutor, yeah, OK.
+
+SPEAKER 7
+It's usually 011 was.
+
+SPEAKER 2
+So they are trying to, yeah, to return a connection. Oh yes, I can unmute it. Yes, I can ask.
+
+SPEAKER 1
+Yeah, yeah, yeah.
+
+SPEAKER 7
+Hush. Can you hear us?
+
+SPEAKER 2
+I'm trying to unmute, but no, it's not allowing me to do that.
+
+SPEAKER 6
+Who's the host? I'm Khalid. No, no, no, it's me.
+
+SPEAKER 2
+I already reclaimed it from Khalid.
+
+SPEAKER 6
+OK, so.
+
+SPEAKER 0
+I'm not tastic.
+
+SPEAKER 2
+You muted me? No, Monika.
+
+SPEAKER 1
+Yes, finally.
+
+SPEAKER 6
+It is tastic, so trying to trouble you.
+
+SPEAKER 2
+No, it's not me.
+
+SPEAKER 1
+With the cameras issues with the camera, what do you mean? Can see.
+
+SPEAKER 3
+So that's a good example of capacity when you assign the story points, right? These are the uncertainties. with That's all right.
+
+SPEAKER 1
+We can just like, let's conclude this activity, then we will, uh, see about the camera. All right, who wants to share what they have come up with activity one? Anyone On campus See for him's biasness towards on campus students. I told you before.
+
+SPEAKER 2
+I told you before she gave them extra time.
+
+SPEAKER 1
+There's nothing like that. If somebody's from online, please go for it.
+
+SPEAKER 4
+So Lemon, I think you talked about one of your
+
+SPEAKER 2
+students. So yeah, I think I got to, so in room
+
+SPEAKER 6
+3 got sick and neg you. Anyone please can share. Steak or negy. Are you Oh, you were there, OK, yeah, yeah, yeah,
+
+SPEAKER 1
+go for it. Thank you.
+
+SPEAKER 3
+So see the physical classroom students are the online students. It's talking about bias.
+
+SPEAKER 5
+OK. So, uh, what I did is, um, So, first of all, um, what we must have is, I think honestly, all of these are um either must have or should have here. Um So, actually, what I have here is that everything except the template is a must-have and template it should have. And if we were to allocate everything, then we will have the first sprint being the basic rules and formatting guide for the APA style. Um, the second one is the interactive system for the citation, and the third sprint is the automated system for the citation. Um, for those 4 user stories they have, we gave them, um, 583, and 5 story points respectively because the first one is 5 because it requires some programming, the second one, it requires both the front end and the back end. The third one is pretty simple, and the fourth one again requires some programming, so that's why we're assigned the starting points, which totals to actually 21, so it's a little bit over capacity and in the worst case, we will drop the feature. Uh, of the story 3, which is the one we say we should have instead of must have, but we would prefer not, um, because that is still like something that the user will be dissatisfied if we don't have it.
+
+SPEAKER 1
+Thank you. I actually have a follow-up question from that. OK, thank you. Um, so you went over capacity, right? Yes, um, how are you, how are you gonna justify that to the client?
+
+SPEAKER 5
+Like being over capacity, yeah, um, so we were justified with the fact that, uh, Um, some of the stories, like for example, story 2, the real-time feedback, that is a very big feature and uh internally we may break it down into multiple tasks, like for example, um, a front-end for displaying the feedback, a back end. For uh managing all the citation rules and uh communication protocol, API and all those things. Uh, so each of these will have start points assigned to them and in total, it shows up to be one of the biggest items in our backlog. So it would justify that because of this big item here, um, it is taking most of our team's capacity and as a result, some other, with all the other tasks added together will be slightly over capacity and we would also give the recommendation that uh uh maybe they can show us their priority and we can organise the task to see if some of them can be like reduced or removed.
+
+SPEAKER 8
+Uh, can I add from Sage point just now, so basically like Uh, what? Yeah, I think we. We use the same concept of, uh, assigning story points, so basically we're overcapacity, right, based on the task breakdown and everything. I think we can justify that uh maybe some of the tasks we can continue to deliver on the next sprint, so maybe sprint 4. So as for now we just only focus on sprint 3, then we break down on which tasks that can be done on sprint 3, and then after that we continue on sprint 4, sprint if you only have time
+
+SPEAKER 1
+for 3 sprints.
+
+SPEAKER 8
+Um, maybe we can prioritise which of the tasks that can be done within the Sprint tree to see whether this can work first, you know, like we want to prioritise on which one that can, uh, deliver to some kind of, uh, deliver the rollout, the first rollout plan,
+
+SPEAKER 1
+yeah. Yeah, yeah, yeah, so basically like if like we only
+
+SPEAKER 8
+like three features that can be Required to work, then we can deliver that first, yeah, something like that.
+
+SPEAKER 1
+So that's good. Thank you. Yeah, very well done and um yeah, you wanna add something yeah yeah yes Suleiman, yeah, just, just to follow
+
+SPEAKER 6
+up in that question with is um um utilising the capacity. So yeah, I think both answer is correct that in the perfect case scenario, but let's assume that We agree that 20 buoyant is our maximum capacity. Now, As you're going to plan for these 3 sprints, are you going to overload yourself, or you might keep some as a, I mean, to managing some risk if something is happening, team member is not there, team member is sick. Do we, or can we just not utilising the 20 points, or that it has to be a must?
+
+SPEAKER 1
+Thank you, Sulaiman for your question. Do you guys wanna answer that, one of you? Sorry, could you repeat the question? Um, so, in a nutshell, what Suleiman is asking is Would you use all your story points? Like if 20 is allocated to you and you are actually like you're in your case, you were using 21, and if you're using all 20, have you put some story points in concentration of risks that could occur if a team member falls sick or something else happens?
+
+SPEAKER 4
+Well, in our case, we have uh lower story points assigned to sprint 3, so we're not, um. So the thing though, so one of my questions was, is it 20 overall, it's 20 per sprint, right? I understand it's 20 per sprint regardless, yeah, if regardless,
+
+SPEAKER 6
+if I mean regardless if it is 20 or for each story or for each sprint, if we agree that in total there are 20 story points for 3 sprints, are we going to utilise fully them? As assigning them or because that that is your team capacity anyway, yeah, so at least the way we did
+
+SPEAKER 4
+it was we allocated much fewer story points to the last sprint so we only have 13, assuming 20 per sprint, we only have 13, so we have that sort of buffer where if something goes wrong we have a little bit of time in sprint 3, so we kept sort of a simpler task towards the end so we know, um, yeah, yeah, yeah, very good.
+
+SPEAKER 6
+I, I'm looking. Yeah, I mean, I'm looking for the buffering or the wall, so that is more aim, sorry, to justify the things. Sorry, buggy, yeah, go ahead. No, ideally, so from their response, they're trying to put
+
+SPEAKER 7
+the buffer towards the sprint 3 rather than that, you need to have a buffer in every sprint. So if something goes wrong at the, like within the sprint, you have enough time to like fix it and then release it. And one thing I want to note as well, if you look into the two epics here, the first one is like APA formatting mastery helps students. So I guess the in terms of prioritisation story three. The if the purpose is to help students to master, then the template helps, so it needs to get the highest story points, the highest weight for that. And then.
+
+SPEAKER 4
+It's APA and that's different citation types. So the third one is not really as necessary.
+
+SPEAKER 7
+If you don't know what are the others available there, then how do you basically master APA because you have the guide in story one already for APA.
+
+SPEAKER 4
+I just, just a thought, I guess.
+
+SPEAKER 7
+Yeah, that, that's a different perspective that I'm trying to bring in. Like when we try to like prioritise or assign story points, people might prioritise in a different way. That's what I was trying to bring into over to you, OK.
+
+SPEAKER 1
+OK, uh, do you have any questions, or if we can wrap up otherwise, I had a small question, right?
+
+SPEAKER 4
+So when you're assigning story points, is it like, can you just assign them on an arbitrary scale because last workshop we looked at Fibonacci sequences and, uh, poker hands and stuff like that. So do we have to follow a specific.
+
+SPEAKER 1
+Yeah, it's good to follow a a specific scale out of all the scales that are available, whichever works better for your team. Yeah, because here we were struggling with like if we
+
+SPEAKER 4
+use Fibonacci for example, right, we can have 13 or we can have 21 and we can't have anything in between. But the capacity is 20, so we were like, oh, but we want something that's like something that's we have already had a few 13 point tasks and there are
+
+SPEAKER 1
+a few, uh, categories, right? Like you can also follow t-shirt sizing or poker planning,
+
+SPEAKER 4
+yeah. I guess the, I guess the problem is that this, it story points are arbitrary, uh, depending on management and your choice, but then here 20 points is like a strict, so, so you would, uh, have a strict capacity.
+
+SPEAKER 1
+In terms of resources and time, because that is limited, right? If you're like only 3 people working and if you have only 2 weeks. So that's where your story point should come from. You would derive it from them, and then how you would allocate it, then that's when the category comes into place.
+
+SPEAKER 3
+OK, so maybe we stop the discussion here. Uh, and there was one point that we have mentioned earlier that it's a baseline that team can have depending on, uh, what the team capacity is because each team might be a mix of different type of people. And therefore, you internally, the team might have a magic number or magic way to decide that this kind of size can be a simpler task compared to a complex one, right? So therefore, it's some arbitrary, some way, um, logic is there. But, uh, I wanted to point your attention to one thing that you have already gone through the, uh, mind of two of your TAs when they were talking about buffer. So, uh, Soleiman said that buffer calculating buffer is important pretty much like the buffer word hits his brain. So that means you are already in the distinction level if that's the, uh, thing, uh, that we are looking for. But think about Bagia. She will not be happy. If you just say the keyword buffer is there, you have to say that buffer has to be there for every sprint. So kind of the thinking or the details that we want to see in your assignment is well thought out. If you wanna go to the HD level, right? That it's not only that you are considering every angle, but you are also able to logically define and justify that why is it actually, it's not just buffer is there, so we just use the word. All right, thank you. Nice discussion both online and offline. Um, let's move on now execution. So we say that in this slide or the content that we have this week is we are trying to look through the planning, execution, monitoring, controlling, and closing. Now when we are coming to execution. Uh, it's pretty much like we're trying to see what's different in the PM book, um, guide versus what's different in agile practise, and, uh, the similarities are there. You are still producing something, uh, in the execution if you're thinking of execution phase in the traditional project management sense, and you are also leading people. That's what's happening within this execution phase. But what's different in the agile, uh, um. Environment or what is actually additional, I would say that you produce several release of software and again you can link back to that iPhone software update uh example over here that users of the new software might be confused by getting several iterations so you're giving several iterations and as I was saying that some people took it critically and they think that probably it's not necessary or probably it's a, it's a, it's a strategy to make the phone slower to um. Make us buy the new phone, but, uh, it happens because that's what the practise is, agile practise is, that you do not complete the finished product, rather, it's a minimum viable product and in every iteration, you keep on improving. Uh, there is also the communications, um, difference. You lead people, but you lead with a different sort of communication, and what that communication is that that you have some ceremonies like every morning you have the, uh, um, stand up meeting. You also have physical and virtual, and when we are saying virtual it's more like. Showing those scrum boards and other, uh, tools that's necessary to make the communication very clear because the communmunication, uh, is one of the challenging aspect of project management, right? And the project manager or a scrum master, whoever it is, who is good in communication is already, um, half of the winner of the game, I would say. Now, next thing, um, when we are looking at sprint execution planning, so planning is pretty much there in every phases. So you cannot just say that planning is something you set aside and then you move on. But you, when you are doing that, what, what does it look like that it's the active phase where the team delivers what was planned, moving user stories from to do to. Done and also maintaining quality, focus, and visibility. So, uh, consistently while you are going through to do, to done, you have some planning and cross-checking that whatever the plan was in the sprint backlog, uh, way or sprint planning way, everything is actually meeting and you are delivering. Uh, in the assignment, then when you do this execution plan, you are expected to follow those steps. I'm not going into those details, but those are some of the things or, uh, most of the things that we expect you to do as part of your execution planning. Next is running effective daily scrums. So one of the ceremonies within that agile, uh, which is the daily scrum, and that's what your demo is, um, where you keep a meeting. There will be a short meeting. Can anyone tell me why the meeting is just 15 minutes, not 12 hours? Usually meetings are at least 1 hour, right? But why is it 15 minutes? It feels awkward, isn't it? You probably travel from one place to another for 1 hour or 2 hours if you are situated on the west or somewhere far, and then you come just for a 15-minute meeting.
+
+SPEAKER 5
+Um, because when the meeting goes longer, people start to discuss about irrelevant details, but instead what we want to focus on is basically what we have on the task board. So that's very brief discussion about like what we have done, what we're going to do, what we are going to do, and what are the problems. Those are very simple topics, and we should just focus on subject matters instead of like the all those like random stuff. And the 1st 15 minutes is always, is that. Is the time where people are most effective when the meeting gets longer and then people start to get distracted. So that's why it's 150, 50 minutes and also that's why it's called a stand up meeting.
+
+SPEAKER 3
+Yes, and that's why it's stand up, right? That you can stand up longer than 15 minutes you will start feeling distracted. So it's sweet and short, but at the same time very focused meeting. That's what you want to do and you stick to agenda, uh, so that saying that that doesn't mean that. Longer meetings are not effective all the time, but that's what the focus or purpose of scrum meeting that, uh, you do a daily basis. It's not like a weekly basis or, you know, fortnightly or something like that, ad hoc, but it's daily update of letting, uh, and it's also one of the part of the scrum pillar which is transparency, right? So when you let everyone know how far you are in the progress of what has been planned. Then you are actually making things transparent and also making things very efficient in a way that, yes, uh, you know that the progress is happening, you know, there are some blockades and some those blockads can be removed and this is how you keep on moving and therefore, um, collaboration is key and we are always saying that agile teams, they are very self organising team. It's not. Like you have to have, uh, been pushed all the time that you have to work or, uh, someone has to monitor. So, uh, you collaborate, you, uh, stay focused within what you're doing. Also important is having some visual aids because that's also part part of transparency, that when you want to be transparent, it's not just what you are, uh, saying in words, but more of what you have done or. What is visible, uh, and it is, uh, visible to everyone in the same way. Therefore, uh, using some, uh, scrum boards, uh, like it can be different tools, Jira, Trello, or it can be even the kanban board where you have the sticky notes, but still in the order of, uh, different swim lanes where you have the, um, um, to do, to done and blockade those kind of swim lengths there. And also be productive. That's what the purpose is there for, uh, daily scrum is short and also it's daily basis. The next one, another ceremony which is backlog grooming. Now again, rather than, uh, going through all of those details, let's think about one example. So backlog grooming is more like, um. Say I, I like kitchen examples very much maybe because I cook, uh, so if, if I have um. Um, restaurant and I have some menu, um, and, uh, one of them is fish and chips. So when I go to, uh, make that one visible on the app that someone can actually give the fish and chips, uh, backlog grooming example will be more of me checking that before that, uh, menu item is visible, I have. All the ingredients, all the cookeries, pans, spices, everything ready so that whenever someone orders, I'm actually able to deliver that, right? So if I know that some of those things are not there, then having that menu displayed so that people come and get disappointed or I start blaming. Naming people that you are unable to deliver this one is not happening. So therefore, backlog grooming is necessary to check that, OK, everything that we are committing is actually ready at hand, right? Now, my question again, I told you earlier that hold on to the people who are doing your sprint planning. Who does the backlog grooming? Product owner Everyone, Agrees. Product owner does the backlog grooming. Switch, what do you think? If product owner is the one who is prioritising the product backlog, is he or she the person who does the backlog grooming as well? They can participate in it, but you also probably need
+
+SPEAKER 5
+your team and as well as the scrum master because they, like the PO defines the tasks priority based on what they or what the clients think is the most important. But from our team, maybe we identify that some have dependency on other tasks and some maybe they are the foundations, some may be hard to change later on. So the team should, uh, first ask for clarification with the PO and second, they do the Real judgement, they do their own justification, maybe even add task or remove tasks on like on their own judgement. So it's like a collaborative task, not just the project owner.
+
+SPEAKER 3
+OK, thank you. So again, going back to that kitchen example or restaurant example, think about when I'm thinking of, uh, the ingredients. Don't we actually ask the chef. That what are the things you need for this item, right? So collaborating the chef or the person who will be the kitchen hand is also somewhere necessary. So, therefore, you cannot just say that, OK, product owner is the sole person doing the, uh, backlog grooming. It's the, again, the team, the, the development team and the scrum master. Everyone's, uh, collaborative effort is needed in backlog grooming. Yeah, you have a question. I have one question because, um, as soon as the
+
+SPEAKER 4
+backlog grooming is done. Yeah, yeah, yeah. Thank you so much. Um, so my question was, like, backlog grooming is done per sprint, but then sprint planning is also done per sprint, right, before each sprint. Um, and the pro, so you're prioritising the stuff on your product backlog here in the backlog grooming, but then in the sprint planning, you anyways have the scrum master and the team coming together and prioritising what goes on to your sprint backlog. So what you're suggesting is the team is doing this, and then the team is also doing the same thing in the sprint planning?
+
+SPEAKER 3
+No. When you are doing the backlog grooming, it's more of aligning the product backlog because, you know, uh, 10 items are there. So among the 10 items probably for the fastest print, 2 items have been prioritised and they have already been moved. And while moving, the priority is set by the product owner, but Product owner set the priority, but the team and the scrub master have to collaborate because they need to know that, OK, these are priority, but are we able to execute all of them within that sprint? Because they need to consider the team capacity and other things. They might not be able because some of the, uh, user stories are so complex, they might break it down and keep it for the later iterations, right? But when they are then grooming the backlog with the rest of the 8 product backlog, uh, sorry, product backlog items, Again, thinking of, OK, these are the priority you can think of. OK, if we have all the ingredients ready for that, what are the things we need to do? We need further refinement or those sort of things. So therefore, involvement is necessary. Maybe not, yeah, maybe not all of the people, but some key people from the team and the scrub master is necessary. OK, thank you. OK. All right, thank you for the question. Uh, moving on, backlog grooming best practises. There are some best practises or examples from the, uh, industry. So they do regular sessions, collaborative approach. That's what we're, we're actually discussing. Then focus on value. Definitely when you are, uh, grooming or, um, organising things, you are thinking of the value again. Value, uh, is something very important. We have talked about, um, uh, while ending the conversation with the predictive approach, right? That in the modern, uh, Project management, we focus more on value rather than just, um, getting the equation that against the resources are we actually creating the right kind of output. Therefore, uh, uh, focus from the value should not be shifted at any time and especially in agile because we think of value first, uh, rather than anything else, right? Documentation and all this and that. OK, breakdown stories, that's also something necessary because when you are doing the grooming, uh, you probably, some of the epics are very complex or user stories are not in a very, um, organised way, so you can also break it down and see whether, um. That is actually, um, easier for the team to later on carry on in a different spring. And you also do the review and refinement. So those are some of the, um, core practises or best practises that's happened in backlog grooming. Uh, now, this is the framework we have been talking about in the scrum that you can see the ceremonies are happening, uh, in the sprint backlog, um, when the sprint. Is running every sprint, say, 2 to 4 weeks of each sprint, you have the daily scrum, you go through the monitoring, uh, execution is happening in between, and you also keep on monitoring and controlling as you go. And finally, we also have the review and the sprint retrospective, but we, we talk about that because the sprint review and retrospective doesn't happen at the. Same time, right, they are two different ceremonies and they also involve different sets of people, so we'll talk about that. But before that we have an activity maybe doing it in class, yeah, um, so rather than going into breakout
+
+SPEAKER 7
+rooms. Thank you. So rather than going into breakout rooms, we'll do it as a whole class, uh, to save the time and then we all can do as a group. So for the same sprint that we discussing, uh, first activity. That is for APS 7 referencing software. Then we have 2 Epics for user stories. So we need to start with what is the sprint goal. Can someone tell me what would be the sprint goal for this particular sprint? Anyone? Can we go back to the slide? Yeah, so this is the activity or the, the app. So we have two epics. What would be the sprint goal? Let's start with online. That's the over to you. Get us a good response.
+
+SPEAKER 2
+Uh, yes, I think we discussed it, um, uh, when we are, uh, kind of working on activity one. For sprint one, I think, um, one of our wonderful students, uh, Carlos talked about it should, it focuses on foundational learning features. So the sprint goal, um, I think we discussed that enable, uh, students to learn APA formatting basics.
+
+SPEAKER 7
+Enable students to learn APA basics formatting. Any, any other responses from the in-person cohort for the sprint goal for this particular sprint? Anyone? OK, I see none. OK, let's move to the next part. Um, so we already have 4 items, so we'll go that, uh, with that, and I guess we did a bit of. Effort as well in the previous activity um in terms of user stories, are there any dependencies? There were 4 user stories from what we see there, can someone tell me, were there any activities that depending on each other, task dependencies. Would you like to?
+
+SPEAKER 6
+Uh, Bagia, remember in the previous discussion in room 3, we have that the team assumption was there is no existing System of feature there. So the team assuming that we need the basic to be there as to be delivering on the sprint one, which is including could be something like what could be the dash for the landing bake, and then from there I have two students, one say that second sprint dependent we're going to have the feedback. It's more to improving that current one. Where the other students say that it could be dependency on the previous one, we could add more feature, and then the dependency on that, it could be the feedback. So, so, I mean, both, they're sharing dependency here in terms of the feedback, and both they're sharing that. Needs for and landing or as there's no existing, so Sprint one has to establish with something that's make it more for the user, oh, this is what it's going to look like.
+
+SPEAKER 7
+OK, uh, we also have another response from here.
+
+SPEAKER 4
+So I was thinking, uh, I was thinking along two lines. There's, there's technical dependencies and then there's like logical dependencies. So technically, I don't think there's many dependencies here, but I can think of a few logically that depend, right? So, we need the formatting guide and the automatic generation of citations and references to exist first. Before you go towards the real-time feedback on the references, right? So you need the guide first, then you need the generation of citations and references, and then you get the feedback. I think logically if you're trying to build upon a product and you're trying to get a minimum viable product, you'd have the guide and the generation first. And if you don't have that, then there's no point in getting feedback if you don't have the basics there. It's so.
+
+SPEAKER 7
+Thank you. Any other responses? So we, we hear two different perspectives. Would you like to share as well? Any thoughts?
+
+SPEAKER 5
+Um, I would say like it highly depends on our assumptions and the, the system architecture. So, like I could, for example, counter his opinion by saying that actually story 4 depends on story two because story two maybe just requires the basic like rules like the Citation rules like where is the author part, where is the title part. Well, story 4 requires you to actually be able to grab the information from other sources. So, you'll need like the basic skeleton there first, knowing which part contains what information before you build like story 4 where you actually grab the information and fill it in. So that's just my idea, but again it's based on how you build your project and how you programme it.
+
+SPEAKER 7
+OK. What if we hear from someone who actually has experienced in the industry? How do you usually define the dependencies? Do we have anyone volunteering online? Carlos, would you like to share your experience? How do you guys usually, uh, decide on dependencies?
+
+SPEAKER 9
+I, uh, well, uh, actually, I, I, I haven't had experience as a grandmaster, but I do, I do think that it should be, um. Should be related with the uh in the project so in should be logical uh with the project for example when we were doing the um. In the last supply when we were building a city. Uh, the first thing that we must do is the layout of the city. So, but I think that the same logic applies for, for every, every feature that we are trying to create. Uh, we have to think about, uh, like the step by step to complete the increment that we need and also, um, Like try to to be logical in, in, in which will be the right order in which we have to do the, the, the things so we can have a, a real increment at the end of the screen.
+
+SPEAKER 7
+Thank you Carlos. Nice, nice summation of the points. um, so we hear like multiple perspectives on how we can define on dependencies, but actually how we decide on dependencies as Carlos said, it's that we think about the background or like the initial things that needs to be there so the other services or other features can. Build on, um, I guess I'm gonna skip the other two because it's about like writing the acceptance criteria and definition of done which you will be anyway doing for your assignment too and I'll hand over back to you like uh, uh, as usual, very nice discussion.
+
+SPEAKER 3
+Um, just, uh, one point on that definition, um, defining acceptance criteria and definition of done. As you can see, it's still planning, but it's more of execution of sprint one. So specific to once you have moved on, uh, to the sprint planning, then you are doing the actual sprint, then execution planning. So before you start working, you have to develop the acceptance criteria. You have to develop the definition of done, right? So it's still within the planning. Now, uh, moving on, monitoring and controlling, um, the difference with the PMO guide. Still, you are checking the actual work versus planned work, um, like the traditional project management, but what is different is that, um, you are, um, going through those scrum. You are also doing a sprint reviews, so there are the ceremonies that you are doing, and through those ceremonies you are actually monitoring and also controlling that the quality or the progress within each sprint is happening and you are actually, uh, Not overpromising and under delivering, right? So a springboard is used instead of tracking gan chart. That's another difference that, uh, while in, uh, traditional or waterfall method, you use Gchat or any other tools, uh, to, uh, monitor progress, but in sprint, uh, scrum board is one of the tools that you are using, uh, to monitor the progress. And you do it on a daily basis. Then also other tools are there like burden and chart or burn up chart, that kind of things are the monitoring tools in, in this agile environment, but in, uh, predictive approach or waterfall approach, earn value management or earn value chart is, um, some kind of tools that we use to, uh, track the progress. Uh, another important concept is velocity. Now, what's velocity? It measures the story points a team can complete. OK. Now, again, there are a few points as you can see, um, and all of those are written sentences, but just two quick questions to understand the velocity. Is it actually, uh, measuring. Multiple teams or comparing teams against each other. No, why not, Sage? I can see you are nodding your head. Why not comparison of team capacity across a few teams? Because velocity is measured against your own like start points,
+
+SPEAKER 5
+your own assignments. So, like, as we mentioned earlier, like starting points, the relative measurements is based on industry, based on your team's internal scale and everything else. So like it's not really like horizontally comparable, although I can't say like it's probably vertically comparable like against your past sprints in that sense like. You can compare it against your own team but not against other teams, especially not across industries or across like different people.
+
+SPEAKER 3
+So, uh, say for example, uh, you have worked the same team has worked across 3 sprints, uh, in one of the sprints their velocity was 25, in one it was 30, in one it was again 30. So what is actually their velocity if I want to come up with a conclusion. Um, I guess math I know, but what, what should we do?
+
+SPEAKER 5
+Like velocity only tells you about like how well you are done in your current sprint and if your estimation is good or bad. So maybe there's something else that's like maybe for each spring they're doing something new and they really don't know about that, so they have like mistake estimating each of the time or something like that. So like a low velocity just means like they probably need some improvement doing their reflection part, but doesn't necessarily mean they are a bad team or you can draw any conclusion from that.
+
+SPEAKER 3
+OK. All right, um, thank you for that. And at the same time there's two things, um, the
+
+SPEAKER 7
+reason that we can't compare two teams is because neither two teams are doing the same task. So then we basically, even at the XP level we are not developing the same thing, so we can't compare the two teams. So the velocity is different from team to team. And the example that you mentioned, as he said it might be because they underestimated the effort overestimated the effort at the same time maybe they haven't done the grooming well or they didn't have clear requirements, so that might have caused the velocity.
+
+SPEAKER 3
+Thank you Bagia and thank you again, um. For the, when, when we do the velocity calculation, we try to understand a team's capacity, right, over the period of time. So they probably have worked for a few sprint until when you cannot understand what is the stable velocity of that team. And this kind of calculation can help you down the way. When that same team become part of another project or a print, because you know that this is the velocity or this is the measurement they have, and that's more stable. So the calculation that I was talking about is probably you, you get an average and understand that that's the average velocity of them. Uh, now, it says, yes, you cannot compare teams, and that means when you have this kind of measurement in future when you plan or when you allocate that team, you have a pretty solid idea that this team has this kind of capacity, right? So therefore, uh, future planning can be easier. Uh, over here, there's an example of Velocity. As you can see that for the first user story, the story point was 3 and completed as planned. Uh, same with the number 3, they have completed as planned, but story point, uh, sorry, user story 2 and 41 is rejected at review and one is partially completed. And what does that mean? Like when you do the velocity analysis, you can see that, OK, in total, they have, um, Completion is 4, but the total out of, uh, 10, 4 is completion. That means 40%. Is behind a schedule and this kind of insight is actually telling you some information that, uh, either when it's rejected at review, that means probably just, um, Sage mentioned earlier that probably they haven't actually reviewed nicely or didn't understand the capacity measurement or didn't understand the complexity or risk associated with that particular user story. Therefore, in future, they have to monitor these sort of things properly. Then the next one is the store, uh, uh, partially completed, so that means the overestimation. So they probably haven't understood or, um, didn't consider the buffer, those sort of things. So, velocity calculation can actually give you some insight that's later on can be helpful in planning your sprint. Uh, visual charts, uh, or visual controls, burn down charts or burn up charts are also some, uh, charts that are used to, uh, see, and we are talking about that, a German, um, uh, um, pillar again that transparency. You want to see that, um, everything that's happening within the team or the way people are progressing in each screen is visible. Therefore, burn on chart and. Burn up chart can help you, uh, visually control the progress. And as you can see over here, uh, on the left, there is the burn down chart and burndown chart is showing if you, uh, you have a target, the blue line, which is the ideal velocity, and the black one is the remaining one. So it shows over there that, uh, the ideal velocity, uh, The black line is actually falling behind, right? So that means, uh, the way the team is progressing is actually not reaching the one that is ideal. Uh, again, uh, the burn up chart is the other way around. Uh, if you have the, the dotted line here, that's the target the team has to achieve. But when you can see that. The story points done is below that, so you can understand that it's not happening. So it burn down chart and burn up charts can give you some realistic, uh, estimate or realistic impression of what has been estimated and how, uh, things can be actually improved or how it's progressing. Uh, so again, looking at this one, the framework, we talked about this, another ceremony, uh, sorry, phase, which is monitoring and controlling. And finally, when we come to the end of the, uh, spring, we are, uh, down to review and retrospective. So that's closing. Uh, and how far we are from closing. So quickly on that, because I know you are all waiting for the, uh, quiz. Just quickly that, um, for the closing when we are thinking of PM B or the, um, the traditional methodology, the focus is still, um, you have all the deliverables, um. Like accepted and or you have the reflection of how you have completed, you have a, a, milestone, that sort of thing, uh, in the traditional way. But what is different in agile is that you have retrospective and retrospective is kind of extracting the lesson learned, um, end of the sprint so that later on you can actually Actually, uh, get better into the next sprint or get some insight what to keep on from your practises. So sprint review and sprint retrospective, these are two, ceremonies. Sprint review is, again, let's have a question. Who does the sprint review? Who are the people involved in the sprint review? Just to summarise this sprint review concept. So we can say a demo of completed work, feedback and discussion, product backlog refinement. These are some of the activities done within that, but who are part of the sprint review. Is there a product owner? Yeah, product owner, scrub master, stakeholders critically, and I believe. Team should be there. So it's pretty much end of the sprint. Therefore, you have all those people because that's how you started and that's how you, uh, ended, uh, probably as, um, um, stakeholder will be client people, personnel will also be over there. But when you go to retrospective, who are the people? think that Just the internal team and the sole purpose of retrospective is to actually look back and get to insight that what was good, that we want to keep in the letter spread and what didn't go well that we want to avoid, right? Therefore, the internal team is the people who are over there. Uh, we skip this one and just summarising on that, the, the agile process, how everything connects. So we have been going through a few of those from the beginning that you define the persona journey mapping. You come to product backlog, yeah, uh, and within that backlog, you prioritise to the, uh, product owner. You go through user stories, sprint release planning, and also sprint execution, and finally, you finish with the ceremonies of retrospective, right? So that's what, uh, concludes our session. And these are some of the tools through which res retrospective is done. One of them, if you can remember, we have done in the, um, uh, applied session like start, stop, continue, that can be one way. Trello can be one tool that can be used also written, uh, you can just write up things in a board and Uh, just the basics that what went well, what didn't go well, and what are the improvements you're looking for. So this is how you can keep, uh, track of retrospective items and then, uh, improve the letters print. Now, let's move on to the well-deserved gift for the session for your patience, and that's the password. Some people talk now. Those who were very quiet. Finish this waiting. OK, thank you, guys. I think you can leave. I'll, uh, we can close the Zoom session. Thank you. Thank you. Thank you very much, everyone.
+
+SPEAKER 2
+Bye bye.
+
+SPEAKER 3
+Thanks bye bye. So
